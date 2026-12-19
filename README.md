@@ -16,6 +16,19 @@ npm start
 
 Open **http://localhost:3001**.
 
+## Downloads
+
+Pre-built binaries for every platform are published on [**GitHub Releases**](https://github.com/heyaryx/arcmono/releases/latest) and the container image on [**GitHub Packages**](https://github.com/heyaryx/arcmono/pkgs/container/arcmono):
+
+| Platform | Package | Link |
+| --- | --- | --- |
+| **macOS** (Apple Silicon) | `.dmg` installer & `.zip` | [Latest Release](https://github.com/heyaryx/arcmono/releases/latest) |
+| **Windows** (x64) | Setup `.exe` & Portable `.exe` | [Latest Release](https://github.com/heyaryx/arcmono/releases/latest) |
+| **Linux** (x64) | `.AppImage`, `.deb`, `.rpm`, `.tar.gz` | [Latest Release](https://github.com/heyaryx/arcmono/releases/latest) |
+| **Android** | Companion `.apk` (`app-debug.apk`) | [Latest Release](https://github.com/heyaryx/arcmono/releases/latest) |
+| **Web / Self-host** | Standalone `.tar.gz` | [Latest Release](https://github.com/heyaryx/arcmono/releases/latest) |
+| **Docker** | `ghcr.io/heyaryx/arcmono:latest` | [GitHub Packages](https://github.com/heyaryx/arcmono/pkgs/container/arcmono) |
+
 ### Interactive Setup TUI (`npm run setup`)
 Auto-detects your OS & GPU (`Apple Silicon MPS`, `NVIDIA CUDA`, or `CPU`) and lets you toggle:
 - **Standalone Mode (No Login / Offline-Ready)** — skips Clerk auth and opens the studio immediately (`ARCMONO_AUTH=off`)

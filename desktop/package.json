@@ -1,7 +1,9 @@
 {
   "name": "arcmono-desktop",
   "version": "0.1.0",
-  "description": "Arcmono Desktop Studio (macOS & Windows)",
+  "description": "Arcmono Desktop Studio (macOS, Windows & Linux)",
+  "homepage": "https://github.com/heyaryx/arcmono",
+  "author": "Arcmono <opensource@arcmono.local>",
   "main": "main.js",
   "private": true,
   "scripts": {
