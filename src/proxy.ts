@@ -1,5 +1,7 @@
 import { clerkMiddleware, createRouteMatcher } from "@clerk/nextjs/server";
-import { NextResponse } from "next/server";
+import { NextResponse, type NextFetchEvent, type NextRequest } from "next/server";
+
+import { isAuthEnabled } from "@/lib/auth";
 
 const isPublicRoute = createRouteMatcher([
   "/sign-in(.*)",
@@ -11,7 +13,7 @@ const isPublicRoute = createRouteMatcher([
 
 const isApiRoute = createRouteMatcher(["/api(.*)"]);
 
-export default clerkMiddleware(async (auth, req) => {
+const clerkHandler = clerkMiddleware(async (auth, req) => {
   if (isPublicRoute(req)) return;
 
   const { userId } = await auth();
@@ -23,6 +25,13 @@ export default clerkMiddleware(async (auth, req) => {
     return NextResponse.redirect(signInUrl);
   }
 });
+
+export default function proxy(req: NextRequest, event: NextFetchEvent) {
+  if (!isAuthEnabled()) {
+    return NextResponse.next();
+  }
+  return clerkHandler(req, event);
+}
 
 export const config = {
   matcher: [

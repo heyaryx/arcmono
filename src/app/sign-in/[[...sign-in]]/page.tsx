@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useSignIn } from "@clerk/nextjs";
 import {
   Button,
@@ -16,8 +16,23 @@ import {
 import { FaApple, FaGoogle } from "react-icons/fa";
 import toast from "react-hot-toast";
 import { ArcmonoLogo } from "@/components/client/arcmono-logo";
+import { useAuthMode } from "@/components/client/auth-context";
 
 export default function SignInPage() {
+  const { authEnabled } = useAuthMode();
+  const router = useRouter();
+
+  useEffect(() => {
+    if (!authEnabled) {
+      router.replace("/app/speech-synthesis/text-to-speech");
+    }
+  }, [authEnabled, router]);
+
+  if (!authEnabled) return null;
+  return <ClerkSignInForm />;
+}
+
+function ClerkSignInForm() {
   const { signIn, errors, fetchStatus } = useSignIn();
   const router = useRouter();
 

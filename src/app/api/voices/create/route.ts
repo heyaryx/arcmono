@@ -3,7 +3,7 @@ import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
-import { auth } from "@clerk/nextjs/server";
+import { getServerAuth } from "@/lib/auth";
 import { parseBuffer } from "music-metadata";
 import { z } from "zod";
 import { prisma } from "@/lib/db";
@@ -73,7 +73,7 @@ async function convertToMonoWav24k(inputBuffer: Buffer): Promise<{
 }
 
 export async function POST(request: Request) {
-  const { userId } = await auth();
+  const { userId } = await getServerAuth();
   if (!userId) {
     return Response.json({ error: "Unauthorized" }, { status: 401 });
   }

@@ -68,3 +68,10 @@ engine/.venv
 /.hyperframes
 /.agents
 skills-lock.json
+
+# desktop & mobile build artifacts
+desktop/node_modules
+desktop/dist
+mobile/node_modules
+mobile/android/app/build
+mobile/android/.gradle

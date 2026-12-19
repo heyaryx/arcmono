@@ -1,7 +1,16 @@
 import { AuthenticateWithRedirectCallback } from "@clerk/nextjs";
+import { redirect } from "next/navigation";
 import { Suspense } from "react";
 
+import { isAuthEnabled } from "@/lib/auth";
+
+export const dynamic = "force-dynamic";
+
 export default function SSOCallbackPage() {
+  if (!isAuthEnabled()) {
+    redirect("/app/speech-synthesis/text-to-speech");
+  }
+
   return (
     <div className="flex min-h-screen items-center justify-center bg-gray-50">
       <div className="flex items-center gap-2 text-sm text-gray-500">

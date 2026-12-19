@@ -1,0 +1,8 @@
+{
+  "appId": "com.arcmono.studio",
+  "appName": "Arcmono",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

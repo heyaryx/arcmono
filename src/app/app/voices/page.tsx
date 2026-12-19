@@ -1,4 +1,4 @@
-import { auth } from "@clerk/nextjs/server";
+import { requirePageUserId } from "@/lib/auth";
 import { PageLayout } from "@/components/client/page-layout";
 import { VoiceLibrary } from "@/components/client/voices/voice-library";
 import { getVoicesList } from "@/lib/history";
@@ -6,7 +6,7 @@ import { getVoicesList } from "@/lib/history";
 export const dynamic = "force-dynamic";
 
 export default async function VoicesLibraryPage() {
-  const { userId } = await auth.protect();
+  const userId = await requirePageUserId();
   const voices = await getVoicesList(userId);
 
   return (

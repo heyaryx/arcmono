@@ -1,4 +1,4 @@
-import { auth } from "@clerk/nextjs/server";
+import { getServerAuth } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { deleteAudio, readAudio } from "@/lib/storage";
 
@@ -6,7 +6,7 @@ export async function GET(
   request: Request,
   { params }: { params: Promise<{ voiceId: string }> },
 ) {
-  const { userId } = await auth();
+  const { userId } = await getServerAuth();
   if (!userId) {
     return new Response("Unauthorized", { status: 401 });
   }
@@ -85,7 +85,7 @@ export async function DELETE(
   _request: Request,
   { params }: { params: Promise<{ voiceId: string }> },
 ) {
-  const { userId } = await auth();
+  const { userId } = await getServerAuth();
   if (!userId) {
     return Response.json({ error: "Unauthorized" }, { status: 401 });
   }

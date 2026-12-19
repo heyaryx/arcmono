@@ -1,4 +1,4 @@
-import { auth } from "@clerk/nextjs/server";
+import { getServerAuth } from "@/lib/auth";
 import { z } from "zod";
 import { prisma } from "@/lib/db";
 import {
@@ -25,7 +25,7 @@ function formatDuration(seconds: number): string {
 }
 
 export async function POST(request: Request) {
-  const { userId } = await auth();
+  const { userId } = await getServerAuth();
   if (!userId) {
     return Response.json({ error: "Unauthorized" }, { status: 401 });
   }

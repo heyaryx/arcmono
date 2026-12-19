@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arcmono — AI Voice Studio</title>
+    <style>
+      :root {
+        --bg: #fafafa;
+        --surface: #ffffff;
+        --ink: #0e0e10;
+        --muted: #52525b;
+        --border: #e4e4e7;
+        --accent: #4b3bff;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+      }
+      .container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 24px 0;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 700;
+        font-size: 20px;
+        letter-spacing: -0.03em;
+        text-decoration: none;
+        color: var(--ink);
+      }
+      .nav-links { display: flex; gap: 20px; align-items: center; }
+      .nav-links a {
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--muted);
+      }
+      .nav-links a:hover { color: var(--ink); }
+      .btn-black {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--ink);
+        color: #ffffff;
+        padding: 10px 18px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .btn-outline {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: #ffffff;
+        color: var(--ink);
+        border: 1px solid var(--border);
+        padding: 10px 18px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .hero {
+        padding: 72px 0 56px;
+        text-align: center;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 14px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: #ffffff;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--muted);
+        margin-bottom: 24px;
+      }
+      .dot { width: 8px; height: 8px; border-radius: 999px; background: var(--accent); }
+      h1 {
+        font-size: clamp(38px, 6vw, 64px);
+        font-weight: 700;
+        letter-spacing: -0.045em;
+        line-height: 1.06;
+        margin-bottom: 20px;
+      }
+      .subtitle {
+        max-width: 620px;
+        margin: 0 auto 32px;
+        font-size: 18px;
+        color: var(--muted);
+      }
+      .cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+        margin-bottom: 44px;
+      }
+      pre.code {
+        max-width: 520px;
+        margin: 0 auto;
+        text-align: left;
+        background: #0e0e10;
+        color: #f4f4f5;
+        padding: 20px 24px;
+        border-radius: 16px;
+        font-family: ui-monospace, "JetBrains Mono", monospace;
+        font-size: 14px;
+        line-height: 1.7;
+        overflow-x: auto;
+      }
+      .section { padding: 48px 0; }
+      .section-title {
+        font-size: 24px;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        margin-bottom: 20px;
+      }
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 16px;
+      }
+      .grid-4 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 16px;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 22px;
+      }
+      .card h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+      .card p { font-size: 13px; color: var(--muted); }
+      .card a {
+        display: inline-block;
+        margin-top: 12px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--accent);
+        text-decoration: none;
+      }
+      footer {
+        border-top: 1px solid var(--border);
+        padding: 32px 0;
+        margin-top: 40px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <a class="brand" href="#">
+          <svg width="28" height="28" viewBox="0 0 512 512" fill="none" stroke-width="72" stroke-linecap="round">
+            <path d="M116 392V256a140 140 0 0 1 280 0v136" stroke="#0E0E10" />
+            <path d="M256 272v120" stroke="#4B3BFF" />
+          </svg>
+          Arcmono
+        </a>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#downloads">Downloads</a>
+          <a href="https://github.com/heyaryx/arcmono" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <div class="badge"><span class="dot"></span>Powered by mono1 · 646 Languages</div>
+        <h1>AI Voice Studio.<br />No Login. Works Offline.</h1>
+        <p class="subtitle">
+          Text to Speech across 646 languages, instant Voice Cloning from a 3–10s sample,
+          and a searchable Voice Library — in one clean studio.
+        </p>
+        <div class="cta-row">
+          <a class="btn-black" href="https://github.com/heyaryx/arcmono/releases" target="_blank" rel="noreferrer">
+            Download Releases
+          </a>
+          <a class="btn-outline" href="https://github.com/heyaryx/arcmono" target="_blank" rel="noreferrer">
+            View on GitHub
+          </a>
+        </div>
+
+        <pre class="code">git clone https://github.com/heyaryx/arcmono.git
+cd arcmono
+npm i && npm run setup && npm start</pre>
+      </section>
+
+      <section id="features" class="section">
+        <h2 class="section-title">Built for Creators &amp; Self-Hosters</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>646-Language Text to Speech</h3>
+            <p>Searchable language picker with Fast, Balanced, and Studio presets plus real-time % generation progress.</p>
+          </div>
+          <div class="card">
+            <h3>Instant Voice Cloning</h3>
+            <p>Upload audio or record directly from your mic, set transcript &amp; language, and add custom voices in seconds.</p>
+          </div>
+          <div class="card">
+            <h3>Zero-Auth &amp; Zero-DB Option</h3>
+            <p>Run completely offline with no Clerk keys and no SQLite setup — or toggle multi-user Clerk auth anytime in the TUI.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="downloads" class="section">
+        <h2 class="section-title">Platforms &amp; Release Assets</h2>
+        <div class="grid-4">
+          <div class="card">
+            <h3>macOS</h3>
+            <p>Apple Silicon / Intel Electron desktop app (<code>.dmg</code>) with offline MPS acceleration.</p>
+            <a href="https://github.com/heyaryx/arcmono/releases" target="_blank" rel="noreferrer">Download .dmg →</a>
+          </div>
+          <div class="card">
+            <h3>Windows</h3>
+            <p>Standalone Electron installer (<code>.exe</code>) + portable build.</p>
+            <a href="https://github.com/heyaryx/arcmono/releases" target="_blank" rel="noreferrer">Download .exe →</a>
+          </div>
+          <div class="card">
+            <h3>Android</h3>
+            <p>Mobile companion <code>.apk</code> — scan the QR code from <code>npm start -- --tunnel</code>.</p>
+            <a href="https://github.com/heyaryx/arcmono/releases" target="_blank" rel="noreferrer">Download .apk →</a>
+          </div>
+          <div class="card">
+            <h3>Web / CLI</h3>
+            <p>Universal Node + Python setup for macOS, Windows, and Linux.</p>
+            <a href="https://github.com/heyaryx/arcmono#readme" target="_blank" rel="noreferrer">Read Setup Guide →</a>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <span>Arcmono · Powered by mono1</span>
+        <span>Open-source AI Voice Studio</span>
+      </footer>
+    </div>
+  </body>
+</html>

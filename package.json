@@ -14,7 +14,7 @@
     "db:push": "prisma db push",
     "db:seed": "tsx scripts/seed-system-voices.ts",
     "engine": "engine/.venv/bin/python engine/mono1_server.py",
-    "tunnel": "cloudflared tunnel --edge-ip-version 4 --config \"$HOME/.cloudflared/arcmono.yml\" run arcmono"
+    "tunnel": "cloudflared tunnel --url http://localhost:3001"
   },
   "dependencies": {
     "@clerk/nextjs": "^7.10.10",
@@ -26,6 +26,7 @@
     "better-sqlite3": "^12.6.2",
     "music-metadata": "^11.12.1",
     "next": "16.1.6",
+    "qrcode": "^1.5.4",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-hot-toast": "^2.5.2",
@@ -38,6 +39,7 @@
     "@tailwindcss/postcss": "^4",
     "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^20",
+    "@types/qrcode": "^1.5.6",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "dotenv": "^17.3.1",

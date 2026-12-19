@@ -6,7 +6,7 @@ export const env = createEnv({
     DATABASE_URL: z.string().min(1).default("file:./data/arcmono.db"),
     AUDIO_STORAGE_DIR: z.string().min(1).default("./data/audio"),
     MONO_V1_API_URL: z.string().url().default("http://127.0.0.1:8001"),
-    APP_URL: z.string().url().default("https://mono.arcnek.com"),
+    APP_URL: z.string().url().default("http://localhost:3001"),
   },
   experimental__runtimeEnv: {},
   skipValidation: !!process.env.SKIP_ENV_VALIDATION,
