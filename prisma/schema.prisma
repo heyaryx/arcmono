@@ -1,0 +1,58 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+enum VoiceVariant {
+  SYSTEM
+  CUSTOM
+}
+
+model Voice {
+  id String @id @default(cuid())
+
+  userId         String?
+  name           String
+  description    String?
+  category       String       @default("GENERAL")
+  language       String       @default("en-US")
+  variant        VoiceVariant @default(SYSTEM)
+  gradientColors String
+  audioPath      String?
+  refText        String?
+
+  clips AudioClip[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([variant])
+  @@index([userId])
+}
+
+model AudioClip {
+  id String @id @default(cuid())
+
+  userId    String
+  service   String  @default("mono_v1")
+  title     String
+  text      String?
+  voiceId   String?
+  voice     Voice?  @relation(fields: [voiceId], references: [id], onDelete: SetNull)
+  voiceName String?
+  audioPath String?
+  duration  String?
+  status    String  @default("ready")
+  language  String? @default("en")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+  @@index([service])
+  @@index([voiceId])
+}

@@ -1,0 +1,4524 @@
+[
+  {
+    "rank": 1,
+    "name": "Abadi",
+    "id": "kbt",
+    "iso639_3": "kbt",
+    "durationHours": 9.73
+  },
+  {
+    "rank": 2,
+    "name": "Abkhazian",
+    "id": "ab",
+    "iso639_3": "abk",
+    "durationHours": 57.27
+  },
+  {
+    "rank": 3,
+    "name": "Abron",
+    "id": "abr",
+    "iso639_3": "abr",
+    "durationHours": 9.22
+  },
+  {
+    "rank": 4,
+    "name": "Abua",
+    "id": "abn",
+    "iso639_3": "abn",
+    "durationHours": 10.27
+  },
+  {
+    "rank": 5,
+    "name": "Adamawa Fulfulde",
+    "id": "fub",
+    "iso639_3": "fub",
+    "durationHours": 13.12
+  },
+  {
+    "rank": 6,
+    "name": "Adyghe",
+    "id": "ady",
+    "iso639_3": "ady",
+    "durationHours": 32.6
+  },
+  {
+    "rank": 7,
+    "name": "Afade",
+    "id": "aal",
+    "iso639_3": "aal",
+    "durationHours": 10.19
+  },
+  {
+    "rank": 8,
+    "name": "Afrikaans",
+    "id": "af",
+    "iso639_3": "afr",
+    "durationHours": 4.4
+  },
+  {
+    "rank": 9,
+    "name": "Agwagwune",
+    "id": "yay",
+    "iso639_3": "yay",
+    "durationHours": 8.26
+  },
+  {
+    "rank": 10,
+    "name": "Aja (Benin)",
+    "id": "ajg",
+    "iso639_3": "ajg",
+    "durationHours": 5.63
+  },
+  {
+    "rank": 11,
+    "name": "Akebu",
+    "id": "keu",
+    "iso639_3": "keu",
+    "durationHours": 9.1
+  },
+  {
+    "rank": 12,
+    "name": "Alago",
+    "id": "ala",
+    "iso639_3": "ala",
+    "durationHours": 11.04
+  },
+  {
+    "rank": 13,
+    "name": "Albanian",
+    "id": "sq",
+    "iso639_3": "sqi",
+    "durationHours": 8.59
+  },
+  {
+    "rank": 14,
+    "name": "Algerian Arabic",
+    "id": "arq",
+    "iso639_3": "arq",
+    "durationHours": 9.64
+  },
+  {
+    "rank": 15,
+    "name": "Algerian Saharan Arabic",
+    "id": "aao",
+    "iso639_3": "aao",
+    "durationHours": 2.02
+  },
+  {
+    "rank": 16,
+    "name": "Ambo-Pasco Quechua",
+    "id": "qva",
+    "iso639_3": "qva",
+    "durationHours": 9.59
+  },
+  {
+    "rank": 17,
+    "name": "Ambonese Malay",
+    "id": "abs",
+    "iso639_3": "abs",
+    "durationHours": 10.03
+  },
+  {
+    "rank": 18,
+    "name": "Amdo Tibetan",
+    "id": "adx",
+    "iso639_3": "adx",
+    "durationHours": 56.94
+  },
+  {
+    "rank": 19,
+    "name": "Amharic",
+    "id": "am",
+    "iso639_3": "amh",
+    "durationHours": 12.83
+  },
+  {
+    "rank": 20,
+    "name": "Anaang",
+    "id": "anw",
+    "iso639_3": "anw",
+    "durationHours": 9.65
+  },
+  {
+    "rank": 21,
+    "name": "Angika",
+    "id": "anp",
+    "iso639_3": "anp",
+    "durationHours": 10.65
+  },
+  {
+    "rank": 22,
+    "name": "Antankarana Malagasy",
+    "id": "xmv",
+    "iso639_3": "xmv",
+    "durationHours": 17.9
+  },
+  {
+    "rank": 23,
+    "name": "Aragonese",
+    "id": "an",
+    "iso639_3": "arg",
+    "durationHours": 16.4
+  },
+  {
+    "rank": 24,
+    "name": "Arbëreshë Albanian",
+    "id": "aae",
+    "iso639_3": "aae",
+    "durationHours": 6.11
+  },
+  {
+    "rank": 25,
+    "name": "Arequipa-La Unión Quechua",
+    "id": "qxu",
+    "iso639_3": "qxu",
+    "durationHours": 10.12
+  },
+  {
+    "rank": 26,
+    "name": "Armenian",
+    "id": "hy",
+    "iso639_3": "hye",
+    "durationHours": 42.15
+  },
+  {
+    "rank": 27,
+    "name": "Ashe",
+    "id": "ahs",
+    "iso639_3": "ahs",
+    "durationHours": 10.62
+  },
+  {
+    "rank": 28,
+    "name": "Ashéninka Perené",
+    "id": "prq",
+    "iso639_3": "prq",
+    "durationHours": 7.16
+  },
+  {
+    "rank": 29,
+    "name": "Askopan",
+    "id": "eiv",
+    "iso639_3": "eiv",
+    "durationHours": 10.44
+  },
+  {
+    "rank": 30,
+    "name": "Assamese",
+    "id": "as",
+    "iso639_3": "asm",
+    "durationHours": 270.85
+  },
+  {
+    "rank": 31,
+    "name": "Asturian",
+    "id": "ast",
+    "iso639_3": "ast",
+    "durationHours": 8.48
+  },
+  {
+    "rank": 32,
+    "name": "Atayal",
+    "id": "tay",
+    "iso639_3": "tay",
+    "durationHours": 7.02
+  },
+  {
+    "rank": 33,
+    "name": "Awak",
+    "id": "awo",
+    "iso639_3": "awo",
+    "durationHours": 10.22
+  },
+  {
+    "rank": 34,
+    "name": "Ayacucho Quechua",
+    "id": "quy",
+    "iso639_3": "quy",
+    "durationHours": 0.05
+  },
+  {
+    "rank": 35,
+    "name": "Azerbaijani",
+    "id": "az",
+    "iso639_3": "aze",
+    "durationHours": 9.84
+  },
+  {
+    "rank": 36,
+    "name": "Baatonum",
+    "id": "bba",
+    "iso639_3": "bba",
+    "durationHours": 10.53
+  },
+  {
+    "rank": 37,
+    "name": "Bacama",
+    "id": "bcy",
+    "iso639_3": "bcy",
+    "durationHours": 9.94
+  },
+  {
+    "rank": 38,
+    "name": "Bade",
+    "id": "bde",
+    "iso639_3": "bde",
+    "durationHours": 9.89
+  },
+  {
+    "rank": 39,
+    "name": "Bafia",
+    "id": "ksf",
+    "iso639_3": "ksf",
+    "durationHours": 16.43
+  },
+  {
+    "rank": 40,
+    "name": "Bafut",
+    "id": "bfd",
+    "iso639_3": "bfd",
+    "durationHours": 9.03
+  },
+  {
+    "rank": 41,
+    "name": "Bagirmi Fulfulde",
+    "id": "fui",
+    "iso639_3": "fui",
+    "durationHours": 15.04
+  },
+  {
+    "rank": 42,
+    "name": "Bago-Kusuntu",
+    "id": "bqg",
+    "iso639_3": "bqg",
+    "durationHours": 8.86
+  },
+  {
+    "rank": 43,
+    "name": "Baharna Arabic",
+    "id": "abv",
+    "iso639_3": "abv",
+    "durationHours": 10.41
+  },
+  {
+    "rank": 44,
+    "name": "Bakoko",
+    "id": "bkh",
+    "iso639_3": "bkh",
+    "durationHours": 6
+  },
+  {
+    "rank": 45,
+    "name": "Balanta-Ganja",
+    "id": "bjt",
+    "iso639_3": "bjt",
+    "durationHours": 9.41
+  },
+  {
+    "rank": 46,
+    "name": "Balti",
+    "id": "bft",
+    "iso639_3": "bft",
+    "durationHours": 16.28
+  },
+  {
+    "rank": 47,
+    "name": "Bamenyam",
+    "id": "bce",
+    "iso639_3": "bce",
+    "durationHours": 9.9
+  },
+  {
+    "rank": 48,
+    "name": "Bamun",
+    "id": "bax",
+    "iso639_3": "bax",
+    "durationHours": 10.24
+  },
+  {
+    "rank": 49,
+    "name": "Bangwinji",
+    "id": "bsj",
+    "iso639_3": "bsj",
+    "durationHours": 10
+  },
+  {
+    "rank": 50,
+    "name": "Banjar",
+    "id": "bjn",
+    "iso639_3": "bjn",
+    "durationHours": 11.68
+  },
+  {
+    "rank": 51,
+    "name": "Bankon",
+    "id": "abb",
+    "iso639_3": "abb",
+    "durationHours": 11.2
+  },
+  {
+    "rank": 52,
+    "name": "Baoulé",
+    "id": "bci",
+    "iso639_3": "bci",
+    "durationHours": 10.21
+  },
+  {
+    "rank": 53,
+    "name": "Bara Malagasy",
+    "id": "bhr",
+    "iso639_3": "bhr",
+    "durationHours": 12.14
+  },
+  {
+    "rank": 54,
+    "name": "Barok",
+    "id": "bjk",
+    "iso639_3": "bjk",
+    "durationHours": 10.16
+  },
+  {
+    "rank": 55,
+    "name": "Basa (Cameroon)",
+    "id": "bas",
+    "iso639_3": "bas",
+    "durationHours": 10.66
+  },
+  {
+    "rank": 56,
+    "name": "Basa (Nigeria)",
+    "id": "bzw",
+    "iso639_3": "bzw",
+    "durationHours": 10.27
+  },
+  {
+    "rank": 57,
+    "name": "Bashkir",
+    "id": "ba",
+    "iso639_3": "bak",
+    "durationHours": 249.1
+  },
+  {
+    "rank": 58,
+    "name": "Basque",
+    "id": "eu",
+    "iso639_3": "eus",
+    "durationHours": 479.86
+  },
+  {
+    "rank": 59,
+    "name": "Batak Mandailing",
+    "id": "btm",
+    "iso639_3": "btm",
+    "durationHours": 11.09
+  },
+  {
+    "rank": 60,
+    "name": "Batanga",
+    "id": "bnm",
+    "iso639_3": "bnm",
+    "durationHours": 15.01
+  },
+  {
+    "rank": 61,
+    "name": "Bateri",
+    "id": "btv",
+    "iso639_3": "btv",
+    "durationHours": 9.8
+  },
+  {
+    "rank": 62,
+    "name": "Bats",
+    "id": "bbl",
+    "iso639_3": "bbl",
+    "durationHours": 11.22
+  },
+  {
+    "rank": 63,
+    "name": "Bayot",
+    "id": "bda",
+    "iso639_3": "bda",
+    "durationHours": 9.47
+  },
+  {
+    "rank": 64,
+    "name": "Bebele",
+    "id": "beb",
+    "iso639_3": "beb",
+    "durationHours": 7.52
+  },
+  {
+    "rank": 65,
+    "name": "Belarusian",
+    "id": "be",
+    "iso639_3": "bel",
+    "durationHours": 1809.43
+  },
+  {
+    "rank": 66,
+    "name": "Bengali",
+    "id": "bn",
+    "iso639_3": "ben",
+    "durationHours": 271.76
+  },
+  {
+    "rank": 67,
+    "name": "Betawi",
+    "id": "bew",
+    "iso639_3": "bew",
+    "durationHours": 11.15
+  },
+  {
+    "rank": 68,
+    "name": "Bhili",
+    "id": "bhb",
+    "iso639_3": "bhb",
+    "durationHours": 9.98
+  },
+  {
+    "rank": 69,
+    "name": "Bhojpuri",
+    "id": "bho",
+    "iso639_3": "bho",
+    "durationHours": 10.05
+  },
+  {
+    "rank": 70,
+    "name": "Bilur",
+    "id": "bxf",
+    "iso639_3": "bxf",
+    "durationHours": 10.84
+  },
+  {
+    "rank": 71,
+    "name": "Bima",
+    "id": "bhp",
+    "iso639_3": "bhp",
+    "durationHours": 10.67
+  },
+  {
+    "rank": 72,
+    "name": "Bodo",
+    "id": "brx",
+    "iso639_3": "brx",
+    "durationHours": 231.57
+  },
+  {
+    "rank": 73,
+    "name": "Boghom",
+    "id": "bux",
+    "iso639_3": "bux",
+    "durationHours": 10.48
+  },
+  {
+    "rank": 74,
+    "name": "Bokyi",
+    "id": "bky",
+    "iso639_3": "bky",
+    "durationHours": 9.85
+  },
+  {
+    "rank": 75,
+    "name": "Bomu",
+    "id": "bmq",
+    "iso639_3": "bmq",
+    "durationHours": 10.68
+  },
+  {
+    "rank": 76,
+    "name": "Bondei",
+    "id": "bou",
+    "iso639_3": "bou",
+    "durationHours": 9.98
+  },
+  {
+    "rank": 77,
+    "name": "Borgu Fulfulde",
+    "id": "fue",
+    "iso639_3": "fue",
+    "durationHours": 20.1
+  },
+  {
+    "rank": 78,
+    "name": "Bosnian",
+    "id": "bs",
+    "iso639_3": "bos",
+    "durationHours": 690.73
+  },
+  {
+    "rank": 79,
+    "name": "Brahui",
+    "id": "brh",
+    "iso639_3": "brh",
+    "durationHours": 19.89
+  },
+  {
+    "rank": 80,
+    "name": "Braj",
+    "id": "bra",
+    "iso639_3": "bra",
+    "durationHours": 10.68
+  },
+  {
+    "rank": 81,
+    "name": "Breton",
+    "id": "br",
+    "iso639_3": "bre",
+    "durationHours": 25.48
+  },
+  {
+    "rank": 82,
+    "name": "Buduma",
+    "id": "bdm",
+    "iso639_3": "bdm",
+    "durationHours": 10.17
+  },
+  {
+    "rank": 83,
+    "name": "Buginese",
+    "id": "bug",
+    "iso639_3": "bug",
+    "durationHours": 11.09
+  },
+  {
+    "rank": 84,
+    "name": "Bukharic",
+    "id": "bhh",
+    "iso639_3": "bhh",
+    "durationHours": 11.38
+  },
+  {
+    "rank": 85,
+    "name": "Bulgarian",
+    "id": "bg",
+    "iso639_3": "bul",
+    "durationHours": 2190.76
+  },
+  {
+    "rank": 86,
+    "name": "Bulu (Cameroon)",
+    "id": "bum",
+    "iso639_3": "bum",
+    "durationHours": 9.06
+  },
+  {
+    "rank": 87,
+    "name": "Bundeli",
+    "id": "bns",
+    "iso639_3": "bns",
+    "durationHours": 10.88
+  },
+  {
+    "rank": 88,
+    "name": "Bunun",
+    "id": "bnn",
+    "iso639_3": "bnn",
+    "durationHours": 9.26
+  },
+  {
+    "rank": 89,
+    "name": "Bura-Pabir",
+    "id": "bwr",
+    "iso639_3": "bwr",
+    "durationHours": 10.4
+  },
+  {
+    "rank": 90,
+    "name": "Burak",
+    "id": "bys",
+    "iso639_3": "bys",
+    "durationHours": 9.92
+  },
+  {
+    "rank": 91,
+    "name": "Burmese",
+    "id": "my",
+    "iso639_3": "mya",
+    "durationHours": 12.14
+  },
+  {
+    "rank": 92,
+    "name": "Burushaski",
+    "id": "bsk",
+    "iso639_3": "bsk",
+    "durationHours": 9.14
+  },
+  {
+    "rank": 93,
+    "name": "Cacaloxtepec Mixtec",
+    "id": "miu",
+    "iso639_3": "miu",
+    "durationHours": 9.18
+  },
+  {
+    "rank": 94,
+    "name": "Cajatambo North Lima Quechua",
+    "id": "qvl",
+    "iso639_3": "qvl",
+    "durationHours": 9.95
+  },
+  {
+    "rank": 95,
+    "name": "Cakfem-Mushere",
+    "id": "cky",
+    "iso639_3": "cky",
+    "durationHours": 8.96
+  },
+  {
+    "rank": 96,
+    "name": "Cameroon Pidgin",
+    "id": "wes",
+    "iso639_3": "wes",
+    "durationHours": 10.06
+  },
+  {
+    "rank": 97,
+    "name": "Campidanese Sardinian",
+    "id": "sro",
+    "iso639_3": "sro",
+    "durationHours": 10.16
+  },
+  {
+    "rank": 98,
+    "name": "Cantonese",
+    "id": "yue",
+    "iso639_3": "yue",
+    "durationHours": 13302.38
+  },
+  {
+    "rank": 99,
+    "name": "Catalan",
+    "id": "ca",
+    "iso639_3": "cat",
+    "durationHours": 3358.6
+  },
+  {
+    "rank": 100,
+    "name": "Cebuano",
+    "id": "ceb",
+    "iso639_3": "ceb",
+    "durationHours": 12.17
+  },
+  {
+    "rank": 101,
+    "name": "Cen",
+    "id": "cen",
+    "iso639_3": "cen",
+    "durationHours": 9.85
+  },
+  {
+    "rank": 102,
+    "name": "Central Kurdish",
+    "id": "ckb",
+    "iso639_3": "ckb",
+    "durationHours": 137.52
+  },
+  {
+    "rank": 103,
+    "name": "Central Nahuatl",
+    "id": "nhn",
+    "iso639_3": "nhn",
+    "durationHours": 9.51
+  },
+  {
+    "rank": 104,
+    "name": "Central Pame",
+    "id": "pbs",
+    "iso639_3": "pbs",
+    "durationHours": 9.69
+  },
+  {
+    "rank": 105,
+    "name": "Central Pashto",
+    "id": "pst",
+    "iso639_3": "pst",
+    "durationHours": 11.4
+  },
+  {
+    "rank": 106,
+    "name": "Central Puebla Nahuatl",
+    "id": "ncx",
+    "iso639_3": "ncx",
+    "durationHours": 9.86
+  },
+  {
+    "rank": 107,
+    "name": "Central Tarahumara",
+    "id": "tar",
+    "iso639_3": "tar",
+    "durationHours": 9.73
+  },
+  {
+    "rank": 108,
+    "name": "Central Yupik",
+    "id": "esu",
+    "iso639_3": "esu",
+    "durationHours": 2.18
+  },
+  {
+    "rank": 109,
+    "name": "Central-Eastern Niger Fulfulde",
+    "id": "fuq",
+    "iso639_3": "fuq",
+    "durationHours": 9.28
+  },
+  {
+    "rank": 110,
+    "name": "Chadian Arabic",
+    "id": "shu",
+    "iso639_3": "shu",
+    "durationHours": 2.29
+  },
+  {
+    "rank": 111,
+    "name": "Chichewa",
+    "id": "ny",
+    "iso639_3": "nya",
+    "durationHours": 10.8
+  },
+  {
+    "rank": 112,
+    "name": "Chichicapan Zapotec",
+    "id": "zpv",
+    "iso639_3": "zpv",
+    "durationHours": 9.85
+  },
+  {
+    "rank": 113,
+    "name": "Chiga",
+    "id": "cgg",
+    "iso639_3": "cgg",
+    "durationHours": 10.84
+  },
+  {
+    "rank": 114,
+    "name": "Chimalapa Zoque",
+    "id": "zoh",
+    "iso639_3": "zoh",
+    "durationHours": 9.35
+  },
+  {
+    "rank": 115,
+    "name": "Chimborazo Highland Quichua",
+    "id": "qug",
+    "iso639_3": "qug",
+    "durationHours": 10.12
+  },
+  {
+    "rank": 116,
+    "name": "Chinese",
+    "id": "zh",
+    "iso639_3": "cmn",
+    "durationHours": 111343.3
+  },
+  {
+    "rank": 117,
+    "name": "Chiquián Ancash Quechua",
+    "id": "qxa",
+    "iso639_3": "qxa",
+    "durationHours": 9.99
+  },
+  {
+    "rank": 118,
+    "name": "Chitwania Tharu",
+    "id": "the",
+    "iso639_3": "the",
+    "durationHours": 10.06
+  },
+  {
+    "rank": 119,
+    "name": "Chokwe",
+    "id": "cjk",
+    "iso639_3": "cjk",
+    "durationHours": 11.01
+  },
+  {
+    "rank": 120,
+    "name": "Chuvash",
+    "id": "cv",
+    "iso639_3": "chv",
+    "durationHours": 23.96
+  },
+  {
+    "rank": 121,
+    "name": "Cibak",
+    "id": "ckl",
+    "iso639_3": "ckl",
+    "durationHours": 10.91
+  },
+  {
+    "rank": 122,
+    "name": "Coastal Konjo",
+    "id": "kjc",
+    "iso639_3": "kjc",
+    "durationHours": 10.18
+  },
+  {
+    "rank": 123,
+    "name": "Copainalá Zoque",
+    "id": "zoc",
+    "iso639_3": "zoc",
+    "durationHours": 10.07
+  },
+  {
+    "rank": 124,
+    "name": "Cornish",
+    "id": "kw",
+    "iso639_3": "cor",
+    "durationHours": 12.15
+  },
+  {
+    "rank": 125,
+    "name": "Corongo Ancash Quechua",
+    "id": "qwa",
+    "iso639_3": "qwa",
+    "durationHours": 9.72
+  },
+  {
+    "rank": 126,
+    "name": "Croatian",
+    "id": "hr",
+    "iso639_3": "hrv",
+    "durationHours": 2795.31
+  },
+  {
+    "rank": 127,
+    "name": "Cross River Mbembe",
+    "id": "mfn",
+    "iso639_3": "mfn",
+    "durationHours": 10.03
+  },
+  {
+    "rank": 128,
+    "name": "Cuyamecalco Mixtec",
+    "id": "xtu",
+    "iso639_3": "xtu",
+    "durationHours": 9.4
+  },
+  {
+    "rank": 129,
+    "name": "Czech",
+    "id": "cs",
+    "iso639_3": "ces",
+    "durationHours": 148.13
+  },
+  {
+    "rank": 130,
+    "name": "Dadiya",
+    "id": "dbd",
+    "iso639_3": "dbd",
+    "durationHours": 9.61
+  },
+  {
+    "rank": 131,
+    "name": "Dagbani",
+    "id": "dag",
+    "iso639_3": "dag",
+    "durationHours": 10.14
+  },
+  {
+    "rank": 132,
+    "name": "Dameli",
+    "id": "dml",
+    "iso639_3": "dml",
+    "durationHours": 9.18
+  },
+  {
+    "rank": 133,
+    "name": "Danish",
+    "id": "da",
+    "iso639_3": "dan",
+    "durationHours": 1665.98
+  },
+  {
+    "rank": 134,
+    "name": "Dargwa",
+    "id": "dar",
+    "iso639_3": "dar",
+    "durationHours": 1.22
+  },
+  {
+    "rank": 135,
+    "name": "Dazaga",
+    "id": "dzg",
+    "iso639_3": "dzg",
+    "durationHours": 9.96
+  },
+  {
+    "rank": 136,
+    "name": "Deccan",
+    "id": "dcc",
+    "iso639_3": "dcc",
+    "durationHours": 10.38
+  },
+  {
+    "rank": 137,
+    "name": "Degema",
+    "id": "deg",
+    "iso639_3": "deg",
+    "durationHours": 11.07
+  },
+  {
+    "rank": 138,
+    "name": "Dera (Nigeria)",
+    "id": "kna",
+    "iso639_3": "kna",
+    "durationHours": 11.91
+  },
+  {
+    "rank": 139,
+    "name": "Dghwede",
+    "id": "dgh",
+    "iso639_3": "dgh",
+    "durationHours": 9.95
+  },
+  {
+    "rank": 140,
+    "name": "Dhatki",
+    "id": "mki",
+    "iso639_3": "mki",
+    "durationHours": 8.83
+  },
+  {
+    "rank": 141,
+    "name": "Dhivehi",
+    "id": "dv",
+    "iso639_3": "div",
+    "durationHours": 38.61
+  },
+  {
+    "rank": 142,
+    "name": "Dhofari Arabic",
+    "id": "adf",
+    "iso639_3": "adf",
+    "durationHours": 0.31
+  },
+  {
+    "rank": 143,
+    "name": "Dijim-Bwilim",
+    "id": "cfa",
+    "iso639_3": "cfa",
+    "durationHours": 10.32
+  },
+  {
+    "rank": 144,
+    "name": "Dogri",
+    "id": "dgo",
+    "iso639_3": "dgo",
+    "durationHours": 117.04
+  },
+  {
+    "rank": 145,
+    "name": "Domaaki",
+    "id": "dmk",
+    "iso639_3": "dmk",
+    "durationHours": 6.38
+  },
+  {
+    "rank": 146,
+    "name": "Dotyali",
+    "id": "dty",
+    "iso639_3": "dty",
+    "durationHours": 10.85
+  },
+  {
+    "rank": 147,
+    "name": "Duala",
+    "id": "dua",
+    "iso639_3": "dua",
+    "durationHours": 12.13
+  },
+  {
+    "rank": 148,
+    "name": "Dutch",
+    "id": "nl",
+    "iso639_3": "nld",
+    "durationHours": 2264.13
+  },
+  {
+    "rank": 149,
+    "name": "Dũya",
+    "id": "ldb",
+    "iso639_3": "ldb",
+    "durationHours": 11.31
+  },
+  {
+    "rank": 150,
+    "name": "Dyula",
+    "id": "dyu",
+    "iso639_3": "dyu",
+    "durationHours": 0.34
+  },
+  {
+    "rank": 151,
+    "name": "Eastern Balochi",
+    "id": "bgp",
+    "iso639_3": "bgp",
+    "durationHours": 10.98
+  },
+  {
+    "rank": 152,
+    "name": "Eastern Bolivian Guaraní",
+    "id": "gui",
+    "iso639_3": "gui",
+    "durationHours": 22.72
+  },
+  {
+    "rank": 153,
+    "name": "Eastern Egyptian Bedawi Arabic",
+    "id": "avl",
+    "iso639_3": "avl",
+    "durationHours": 1.86
+  },
+  {
+    "rank": 154,
+    "name": "Eastern Krahn",
+    "id": "kqo",
+    "iso639_3": "kqo",
+    "durationHours": 9.28
+  },
+  {
+    "rank": 155,
+    "name": "Eastern Mari",
+    "id": "mhr",
+    "iso639_3": "mhr",
+    "durationHours": 272.31
+  },
+  {
+    "rank": 156,
+    "name": "Eastern Yiddish",
+    "id": "ydd",
+    "iso639_3": "ydd",
+    "durationHours": 18.43
+  },
+  {
+    "rank": 157,
+    "name": "Ebrié",
+    "id": "ebr",
+    "iso639_3": "ebr",
+    "durationHours": 1.5
+  },
+  {
+    "rank": 158,
+    "name": "Eggon",
+    "id": "ego",
+    "iso639_3": "ego",
+    "durationHours": 9.95
+  },
+  {
+    "rank": 159,
+    "name": "Egyptian Arabic",
+    "id": "arz",
+    "iso639_3": "arz",
+    "durationHours": 23.23
+  },
+  {
+    "rank": 160,
+    "name": "Ejagham",
+    "id": "etu",
+    "iso639_3": "etu",
+    "durationHours": 10.3
+  },
+  {
+    "rank": 161,
+    "name": "Eleme",
+    "id": "elm",
+    "iso639_3": "elm",
+    "durationHours": 11.27
+  },
+  {
+    "rank": 162,
+    "name": "Eloyi",
+    "id": "afo",
+    "iso639_3": "afo",
+    "durationHours": 11.21
+  },
+  {
+    "rank": 163,
+    "name": "Embu",
+    "id": "ebu",
+    "iso639_3": "ebu",
+    "durationHours": 9.81
+  },
+  {
+    "rank": 164,
+    "name": "English",
+    "id": "en",
+    "iso639_3": "eng",
+    "durationHours": 206061.1
+  },
+  {
+    "rank": 165,
+    "name": "Erzya",
+    "id": "myv",
+    "iso639_3": "myv",
+    "durationHours": 3.1
+  },
+  {
+    "rank": 166,
+    "name": "Esan",
+    "id": "ish",
+    "iso639_3": "ish",
+    "durationHours": 10.05
+  },
+  {
+    "rank": 167,
+    "name": "Esperanto",
+    "id": "eo",
+    "iso639_3": "epo",
+    "durationHours": 1396.64
+  },
+  {
+    "rank": 168,
+    "name": "Estonian",
+    "id": "et",
+    "iso639_3": "est",
+    "durationHours": 960.37
+  },
+  {
+    "rank": 169,
+    "name": "Eton (Cameroon)",
+    "id": "eto",
+    "iso639_3": "eto",
+    "durationHours": 7.43
+  },
+  {
+    "rank": 170,
+    "name": "Ewondo",
+    "id": "ewo",
+    "iso639_3": "ewo",
+    "durationHours": 12.71
+  },
+  {
+    "rank": 171,
+    "name": "Extremaduran",
+    "id": "ext",
+    "iso639_3": "ext",
+    "durationHours": 13.59
+  },
+  {
+    "rank": 172,
+    "name": "Fang (Equatorial Guinea)",
+    "id": "fan",
+    "iso639_3": "fan",
+    "durationHours": 3.51
+  },
+  {
+    "rank": 173,
+    "name": "Fanti",
+    "id": "fat",
+    "iso639_3": "fat",
+    "durationHours": 11.38
+  },
+  {
+    "rank": 174,
+    "name": "Farefare",
+    "id": "gur",
+    "iso639_3": "gur",
+    "durationHours": 9.24
+  },
+  {
+    "rank": 175,
+    "name": "Fe'fe'",
+    "id": "fmp",
+    "iso639_3": "fmp",
+    "durationHours": 9.86
+  },
+  {
+    "rank": 176,
+    "name": "Filipino",
+    "id": "fil",
+    "iso639_3": "fil",
+    "durationHours": 7.71
+  },
+  {
+    "rank": 177,
+    "name": "Filomena Mata-Coahuitlán Totonac",
+    "id": "tlp",
+    "iso639_3": "tlp",
+    "durationHours": 11.35
+  },
+  {
+    "rank": 178,
+    "name": "Finnish",
+    "id": "fi",
+    "iso639_3": "fin",
+    "durationHours": 468.62
+  },
+  {
+    "rank": 179,
+    "name": "Fipa",
+    "id": "fip",
+    "iso639_3": "fip",
+    "durationHours": 10.55
+  },
+  {
+    "rank": 180,
+    "name": "French",
+    "id": "fr",
+    "iso639_3": "fra",
+    "durationHours": 23675.32
+  },
+  {
+    "rank": 181,
+    "name": "Fulah",
+    "id": "ff",
+    "iso639_3": "ful",
+    "durationHours": 13.84
+  },
+  {
+    "rank": 182,
+    "name": "Galician",
+    "id": "gl",
+    "iso639_3": "glg",
+    "durationHours": 208.81
+  },
+  {
+    "rank": 183,
+    "name": "Gambian Wolof",
+    "id": "wof",
+    "iso639_3": "wof",
+    "durationHours": 9.46
+  },
+  {
+    "rank": 184,
+    "name": "Ganda",
+    "id": "lg",
+    "iso639_3": "lug",
+    "durationHours": 447.82
+  },
+  {
+    "rank": 185,
+    "name": "Garhwali",
+    "id": "gbm",
+    "iso639_3": "gbm",
+    "durationHours": 19.14
+  },
+  {
+    "rank": 186,
+    "name": "Gawar-Bati",
+    "id": "gwt",
+    "iso639_3": "gwt",
+    "durationHours": 12.16
+  },
+  {
+    "rank": 187,
+    "name": "Gawri",
+    "id": "gwc",
+    "iso639_3": "gwc",
+    "durationHours": 10.83
+  },
+  {
+    "rank": 188,
+    "name": "Gbagyi",
+    "id": "gbr",
+    "iso639_3": "gbr",
+    "durationHours": 12.12
+  },
+  {
+    "rank": 189,
+    "name": "Gbari",
+    "id": "gby",
+    "iso639_3": "gby",
+    "durationHours": 12.59
+  },
+  {
+    "rank": 190,
+    "name": "Geji",
+    "id": "gyz",
+    "iso639_3": "gyz",
+    "durationHours": 10.49
+  },
+  {
+    "rank": 191,
+    "name": "Gen",
+    "id": "gej",
+    "iso639_3": "gej",
+    "durationHours": 5.39
+  },
+  {
+    "rank": 192,
+    "name": "Georgian",
+    "id": "ka",
+    "iso639_3": "kat",
+    "durationHours": 156.96
+  },
+  {
+    "rank": 193,
+    "name": "German",
+    "id": "de",
+    "iso639_3": "deu",
+    "durationHours": 21927.13
+  },
+  {
+    "rank": 194,
+    "name": "Geser-Gorom",
+    "id": "ges",
+    "iso639_3": "ges",
+    "durationHours": 10.08
+  },
+  {
+    "rank": 195,
+    "name": "Gheg Albanian",
+    "id": "aln",
+    "iso639_3": "aln",
+    "durationHours": 3.92
+  },
+  {
+    "rank": 196,
+    "name": "Ghomálá'",
+    "id": "bbj",
+    "iso639_3": "bbj",
+    "durationHours": 7.32
+  },
+  {
+    "rank": 197,
+    "name": "Gidar",
+    "id": "gid",
+    "iso639_3": "gid",
+    "durationHours": 10.06
+  },
+  {
+    "rank": 198,
+    "name": "Glavda",
+    "id": "glw",
+    "iso639_3": "glw",
+    "durationHours": 10.51
+  },
+  {
+    "rank": 199,
+    "name": "Goan Konkani",
+    "id": "gom",
+    "iso639_3": "gom",
+    "durationHours": 9.82
+  },
+  {
+    "rank": 200,
+    "name": "Goaria",
+    "id": "gig",
+    "iso639_3": "gig",
+    "durationHours": 9.41
+  },
+  {
+    "rank": 201,
+    "name": "Goemai",
+    "id": "ank",
+    "iso639_3": "ank",
+    "durationHours": 10
+  },
+  {
+    "rank": 202,
+    "name": "Gola",
+    "id": "gol",
+    "iso639_3": "gol",
+    "durationHours": 9.26
+  },
+  {
+    "rank": 203,
+    "name": "Greek",
+    "id": "el",
+    "iso639_3": "ell",
+    "durationHours": 2412.54
+  },
+  {
+    "rank": 204,
+    "name": "Guarani",
+    "id": "gn",
+    "iso639_3": "grn",
+    "durationHours": 4.06
+  },
+  {
+    "rank": 205,
+    "name": "Guduf-Gava",
+    "id": "gdf",
+    "iso639_3": "gdf",
+    "durationHours": 12.21
+  },
+  {
+    "rank": 206,
+    "name": "Guerrero Amuzgo",
+    "id": "amu",
+    "iso639_3": "amu",
+    "durationHours": 10.1
+  },
+  {
+    "rank": 207,
+    "name": "Gujarati",
+    "id": "gu",
+    "iso639_3": "guj",
+    "durationHours": 91.18
+  },
+  {
+    "rank": 208,
+    "name": "Gujari",
+    "id": "gju",
+    "iso639_3": "gju",
+    "durationHours": 8.66
+  },
+  {
+    "rank": 209,
+    "name": "Gulf Arabic",
+    "id": "afb",
+    "iso639_3": "afb",
+    "durationHours": 98.55
+  },
+  {
+    "rank": 210,
+    "name": "Gurgula",
+    "id": "ggg",
+    "iso639_3": "ggg",
+    "durationHours": 7.12
+  },
+  {
+    "rank": 211,
+    "name": "Gusii",
+    "id": "guz",
+    "iso639_3": "guz",
+    "durationHours": 9.5
+  },
+  {
+    "rank": 212,
+    "name": "Gusilay",
+    "id": "gsl",
+    "iso639_3": "gsl",
+    "durationHours": 10
+  },
+  {
+    "rank": 213,
+    "name": "Gweno",
+    "id": "gwe",
+    "iso639_3": "gwe",
+    "durationHours": 8.87
+  },
+  {
+    "rank": 214,
+    "name": "Güilá Zapotec",
+    "id": "ztu",
+    "iso639_3": "ztu",
+    "durationHours": 9.17
+  },
+  {
+    "rank": 215,
+    "name": "Hadothi",
+    "id": "hoj",
+    "iso639_3": "hoj",
+    "durationHours": 10.08
+  },
+  {
+    "rank": 216,
+    "name": "Hahon",
+    "id": "hah",
+    "iso639_3": "hah",
+    "durationHours": 9.64
+  },
+  {
+    "rank": 217,
+    "name": "Haitian",
+    "id": "ht",
+    "iso639_3": "hat",
+    "durationHours": 0.04
+  },
+  {
+    "rank": 218,
+    "name": "Hakha Chin",
+    "id": "cnh",
+    "iso639_3": "cnh",
+    "durationHours": 2.24
+  },
+  {
+    "rank": 219,
+    "name": "Hakö",
+    "id": "hao",
+    "iso639_3": "hao",
+    "durationHours": 8.56
+  },
+  {
+    "rank": 220,
+    "name": "Halia",
+    "id": "hla",
+    "iso639_3": "hla",
+    "durationHours": 9.86
+  },
+  {
+    "rank": 221,
+    "name": "Hausa",
+    "id": "ha",
+    "iso639_3": "hau",
+    "durationHours": 17.75
+  },
+  {
+    "rank": 222,
+    "name": "Hawaiian",
+    "id": "haw",
+    "iso639_3": "haw",
+    "durationHours": 11.79
+  },
+  {
+    "rank": 223,
+    "name": "Hazaragi",
+    "id": "haz",
+    "iso639_3": "haz",
+    "durationHours": 9.69
+  },
+  {
+    "rank": 224,
+    "name": "Hebrew",
+    "id": "he",
+    "iso639_3": "heb",
+    "durationHours": 13.4
+  },
+  {
+    "rank": 225,
+    "name": "Hemba",
+    "id": "hem",
+    "iso639_3": "hem",
+    "durationHours": 9.53
+  },
+  {
+    "rank": 226,
+    "name": "Herero",
+    "id": "hz",
+    "iso639_3": "her",
+    "durationHours": 9.59
+  },
+  {
+    "rank": 227,
+    "name": "Highland Konjo",
+    "id": "kjk",
+    "iso639_3": "kjk",
+    "durationHours": 10.21
+  },
+  {
+    "rank": 228,
+    "name": "Hijazi Arabic",
+    "id": "acw",
+    "iso639_3": "acw",
+    "durationHours": 22.32
+  },
+  {
+    "rank": 229,
+    "name": "Hindi",
+    "id": "hi",
+    "iso639_3": "hin",
+    "durationHours": 117.17
+  },
+  {
+    "rank": 230,
+    "name": "Huarijio",
+    "id": "var",
+    "iso639_3": "var",
+    "durationHours": 9.28
+  },
+  {
+    "rank": 231,
+    "name": "Huautla Mazatec",
+    "id": "mau",
+    "iso639_3": "mau",
+    "durationHours": 6.39
+  },
+  {
+    "rank": 232,
+    "name": "Huaxcaleca Nahuatl",
+    "id": "nhq",
+    "iso639_3": "nhq",
+    "durationHours": 5.07
+  },
+  {
+    "rank": 233,
+    "name": "Huba",
+    "id": "hbb",
+    "iso639_3": "hbb",
+    "durationHours": 10.7
+  },
+  {
+    "rank": 234,
+    "name": "Huitepec Mixtec",
+    "id": "mxs",
+    "iso639_3": "mxs",
+    "durationHours": 9.64
+  },
+  {
+    "rank": 235,
+    "name": "Hula",
+    "id": "hul",
+    "iso639_3": "hul",
+    "durationHours": 10.33
+  },
+  {
+    "rank": 236,
+    "name": "Hungarian",
+    "id": "hu",
+    "iso639_3": "hun",
+    "durationHours": 255.83
+  },
+  {
+    "rank": 237,
+    "name": "Hunjara-Kaina Ke",
+    "id": "hkk",
+    "iso639_3": "hkk",
+    "durationHours": 8.69
+  },
+  {
+    "rank": 238,
+    "name": "Hwana",
+    "id": "hwo",
+    "iso639_3": "hwo",
+    "durationHours": 11.23
+  },
+  {
+    "rank": 239,
+    "name": "Ibibio",
+    "id": "ibb",
+    "iso639_3": "ibb",
+    "durationHours": 7.38
+  },
+  {
+    "rank": 240,
+    "name": "Icelandic",
+    "id": "is",
+    "iso639_3": "isl",
+    "durationHours": 647.29
+  },
+  {
+    "rank": 241,
+    "name": "Idakho-Isukha-Tiriki",
+    "id": "ida",
+    "iso639_3": "ida",
+    "durationHours": 9.31
+  },
+  {
+    "rank": 242,
+    "name": "Idoma",
+    "id": "idu",
+    "iso639_3": "idu",
+    "durationHours": 11.16
+  },
+  {
+    "rank": 243,
+    "name": "Igbo",
+    "id": "ig",
+    "iso639_3": "ibo",
+    "durationHours": 13.69
+  },
+  {
+    "rank": 244,
+    "name": "Igo",
+    "id": "ahl",
+    "iso639_3": "ahl",
+    "durationHours": 9.22
+  },
+  {
+    "rank": 245,
+    "name": "Ikposo",
+    "id": "kpo",
+    "iso639_3": "kpo",
+    "durationHours": 7.83
+  },
+  {
+    "rank": 246,
+    "name": "Ikwere",
+    "id": "ikw",
+    "iso639_3": "ikw",
+    "durationHours": 10
+  },
+  {
+    "rank": 247,
+    "name": "Imbabura Highland Quichua",
+    "id": "qvi",
+    "iso639_3": "qvi",
+    "durationHours": 11
+  },
+  {
+    "rank": 248,
+    "name": "Indonesian",
+    "id": "id",
+    "iso639_3": "ind",
+    "durationHours": 6327.87
+  },
+  {
+    "rank": 249,
+    "name": "Indus Kohistani",
+    "id": "mvy",
+    "iso639_3": "mvy",
+    "durationHours": 21.64
+  },
+  {
+    "rank": 250,
+    "name": "Interlingua (International Auxiliary Language Association)",
+    "id": "ia",
+    "iso639_3": "ina",
+    "durationHours": 13.48
+  },
+  {
+    "rank": 251,
+    "name": "Inupiaq",
+    "id": "ik",
+    "iso639_3": "ipk",
+    "durationHours": 2.11
+  },
+  {
+    "rank": 252,
+    "name": "Irish",
+    "id": "ga",
+    "iso639_3": "gle",
+    "durationHours": 21.4
+  },
+  {
+    "rank": 253,
+    "name": "Iron Ossetic",
+    "id": "os",
+    "iso639_3": "oss",
+    "durationHours": 1.38
+  },
+  {
+    "rank": 254,
+    "name": "Isekiri",
+    "id": "its",
+    "iso639_3": "its",
+    "durationHours": 11.85
+  },
+  {
+    "rank": 255,
+    "name": "Isoko",
+    "id": "iso",
+    "iso639_3": "iso",
+    "durationHours": 10.33
+  },
+  {
+    "rank": 256,
+    "name": "Italian",
+    "id": "it",
+    "iso639_3": "ita",
+    "durationHours": 9402.46
+  },
+  {
+    "rank": 257,
+    "name": "Ito",
+    "id": "itw",
+    "iso639_3": "itw",
+    "durationHours": 9.19
+  },
+  {
+    "rank": 258,
+    "name": "Itzá",
+    "id": "itz",
+    "iso639_3": "itz",
+    "durationHours": 7.08
+  },
+  {
+    "rank": 259,
+    "name": "Ixtayutla Mixtec",
+    "id": "vmj",
+    "iso639_3": "vmj",
+    "durationHours": 10.17
+  },
+  {
+    "rank": 260,
+    "name": "Izon",
+    "id": "ijc",
+    "iso639_3": "ijc",
+    "durationHours": 9.95
+  },
+  {
+    "rank": 261,
+    "name": "Jambi Malay",
+    "id": "jax",
+    "iso639_3": "jax",
+    "durationHours": 10.29
+  },
+  {
+    "rank": 262,
+    "name": "Japanese",
+    "id": "ja",
+    "iso639_3": "jpn",
+    "durationHours": 36914.4
+  },
+  {
+    "rank": 263,
+    "name": "Jaqaru",
+    "id": "jqr",
+    "iso639_3": "jqr",
+    "durationHours": 9.32
+  },
+  {
+    "rank": 264,
+    "name": "Jauja Wanca Quechua",
+    "id": "qxw",
+    "iso639_3": "qxw",
+    "durationHours": 11.42
+  },
+  {
+    "rank": 265,
+    "name": "Jaunsari",
+    "id": "jns",
+    "iso639_3": "jns",
+    "durationHours": 11.25
+  },
+  {
+    "rank": 266,
+    "name": "Javanese",
+    "id": "jv",
+    "iso639_3": "jav",
+    "durationHours": 11.19
+  },
+  {
+    "rank": 267,
+    "name": "Jiba",
+    "id": "juo",
+    "iso639_3": "juo",
+    "durationHours": 10.43
+  },
+  {
+    "rank": 268,
+    "name": "Jju",
+    "id": "kaj",
+    "iso639_3": "kaj",
+    "durationHours": 10.16
+  },
+  {
+    "rank": 269,
+    "name": "Judeo-Moroccan Arabic",
+    "id": "aju",
+    "iso639_3": "aju",
+    "durationHours": 7.21
+  },
+  {
+    "rank": 270,
+    "name": "Juxtlahuaca Mixtec",
+    "id": "vmc",
+    "iso639_3": "vmc",
+    "durationHours": 9.43
+  },
+  {
+    "rank": 271,
+    "name": "Kabardian",
+    "id": "kbd",
+    "iso639_3": "kbd",
+    "durationHours": 108.35
+  },
+  {
+    "rank": 272,
+    "name": "Kabras",
+    "id": "lkb",
+    "iso639_3": "lkb",
+    "durationHours": 9.99
+  },
+  {
+    "rank": 273,
+    "name": "Kabuverdianu",
+    "id": "kea",
+    "iso639_3": "kea",
+    "durationHours": 10.51
+  },
+  {
+    "rank": 274,
+    "name": "Kabyle",
+    "id": "kab",
+    "iso639_3": "kab",
+    "durationHours": 529.52
+  },
+  {
+    "rank": 275,
+    "name": "Kachi Koli",
+    "id": "gjk",
+    "iso639_3": "gjk",
+    "durationHours": 20.83
+  },
+  {
+    "rank": 276,
+    "name": "Kairak",
+    "id": "ckr",
+    "iso639_3": "ckr",
+    "durationHours": 10.51
+  },
+  {
+    "rank": 277,
+    "name": "Kalabari",
+    "id": "ijn",
+    "iso639_3": "ijn",
+    "durationHours": 11.04
+  },
+  {
+    "rank": 278,
+    "name": "Kalasha",
+    "id": "kls",
+    "iso639_3": "kls",
+    "durationHours": 9.11
+  },
+  {
+    "rank": 279,
+    "name": "Kalenjin",
+    "id": "kln",
+    "iso639_3": "kln",
+    "durationHours": 40.42
+  },
+  {
+    "rank": 280,
+    "name": "Kalkoti",
+    "id": "xka",
+    "iso639_3": "xka",
+    "durationHours": 8
+  },
+  {
+    "rank": 281,
+    "name": "Kamba",
+    "id": "kam",
+    "iso639_3": "kam",
+    "durationHours": 14.72
+  },
+  {
+    "rank": 282,
+    "name": "Kamo",
+    "id": "kcq",
+    "iso639_3": "kcq",
+    "durationHours": 10.49
+  },
+  {
+    "rank": 283,
+    "name": "Kanauji",
+    "id": "bjj",
+    "iso639_3": "bjj",
+    "durationHours": 11.01
+  },
+  {
+    "rank": 284,
+    "name": "Kanembu",
+    "id": "kbl",
+    "iso639_3": "kbl",
+    "durationHours": 10.19
+  },
+  {
+    "rank": 285,
+    "name": "Kannada",
+    "id": "kn",
+    "iso639_3": "kan",
+    "durationHours": 128.06
+  },
+  {
+    "rank": 286,
+    "name": "Karekare",
+    "id": "kai",
+    "iso639_3": "kai",
+    "durationHours": 10.52
+  },
+  {
+    "rank": 287,
+    "name": "Kashmiri",
+    "id": "ks",
+    "iso639_3": "kas",
+    "durationHours": 110.42
+  },
+  {
+    "rank": 288,
+    "name": "Kathoriya Tharu",
+    "id": "tkt",
+    "iso639_3": "tkt",
+    "durationHours": 10.64
+  },
+  {
+    "rank": 289,
+    "name": "Kati",
+    "id": "bsh",
+    "iso639_3": "bsh",
+    "durationHours": 8.77
+  },
+  {
+    "rank": 290,
+    "name": "Kazakh",
+    "id": "kk",
+    "iso639_3": "kaz",
+    "durationHours": 1537.29
+  },
+  {
+    "rank": 291,
+    "name": "Keiyo",
+    "id": "eyo",
+    "iso639_3": "eyo",
+    "durationHours": 9.24
+  },
+  {
+    "rank": 292,
+    "name": "Khams Tibetan",
+    "id": "khg",
+    "iso639_3": "khg",
+    "durationHours": 6.38
+  },
+  {
+    "rank": 293,
+    "name": "Khana",
+    "id": "ogo",
+    "iso639_3": "ogo",
+    "durationHours": 10.51
+  },
+  {
+    "rank": 294,
+    "name": "Khetrani",
+    "id": "xhe",
+    "iso639_3": "xhe",
+    "durationHours": 9.4
+  },
+  {
+    "rank": 295,
+    "name": "Khmer",
+    "id": "km",
+    "iso639_3": "khm",
+    "durationHours": 7.1
+  },
+  {
+    "rank": 296,
+    "name": "Khowar",
+    "id": "khw",
+    "iso639_3": "khw",
+    "durationHours": 15.55
+  },
+  {
+    "rank": 297,
+    "name": "Kinga",
+    "id": "zga",
+    "iso639_3": "zga",
+    "durationHours": 9.5
+  },
+  {
+    "rank": 298,
+    "name": "Kinnauri",
+    "id": "kfk",
+    "iso639_3": "kfk",
+    "durationHours": 10.32
+  },
+  {
+    "rank": 299,
+    "name": "Kinyarwanda",
+    "id": "rw",
+    "iso639_3": "kin",
+    "durationHours": 2021.66
+  },
+  {
+    "rank": 300,
+    "name": "Kirghiz",
+    "id": "ky",
+    "iso639_3": "kir",
+    "durationHours": 46.63
+  },
+  {
+    "rank": 301,
+    "name": "Kirya-Konzəl",
+    "id": "fkk",
+    "iso639_3": "fkk",
+    "durationHours": 9.98
+  },
+  {
+    "rank": 302,
+    "name": "Kochila Tharu",
+    "id": "thq",
+    "iso639_3": "thq",
+    "durationHours": 10.28
+  },
+  {
+    "rank": 303,
+    "name": "Kohistani Shina",
+    "id": "plk",
+    "iso639_3": "plk",
+    "durationHours": 12.75
+  },
+  {
+    "rank": 304,
+    "name": "Kohumono",
+    "id": "bcs",
+    "iso639_3": "bcs",
+    "durationHours": 10.45
+  },
+  {
+    "rank": 305,
+    "name": "Kok Borok",
+    "id": "trp",
+    "iso639_3": "trp",
+    "durationHours": 10.74
+  },
+  {
+    "rank": 306,
+    "name": "Kol (Papua New Guinea)",
+    "id": "kol",
+    "iso639_3": "kol",
+    "durationHours": 9.95
+  },
+  {
+    "rank": 307,
+    "name": "Kom (Cameroon)",
+    "id": "bkm",
+    "iso639_3": "bkm",
+    "durationHours": 10.76
+  },
+  {
+    "rank": 308,
+    "name": "Koma",
+    "id": "kmy",
+    "iso639_3": "kmy",
+    "durationHours": 10.28
+  },
+  {
+    "rank": 309,
+    "name": "Konkani",
+    "id": "knn",
+    "iso639_3": "knn",
+    "durationHours": 112.83
+  },
+  {
+    "rank": 310,
+    "name": "Konzo",
+    "id": "koo",
+    "iso639_3": "koo",
+    "durationHours": 13.23
+  },
+  {
+    "rank": 311,
+    "name": "Korean",
+    "id": "ko",
+    "iso639_3": "kor",
+    "durationHours": 8609.28
+  },
+  {
+    "rank": 312,
+    "name": "Korwa",
+    "id": "kfp",
+    "iso639_3": "kfp",
+    "durationHours": 11.87
+  },
+  {
+    "rank": 313,
+    "name": "Kota (India)",
+    "id": "kfe",
+    "iso639_3": "kfe",
+    "durationHours": 10.25
+  },
+  {
+    "rank": 314,
+    "name": "Koti",
+    "id": "eko",
+    "iso639_3": "eko",
+    "durationHours": 8.15
+  },
+  {
+    "rank": 315,
+    "name": "Kuanua",
+    "id": "ksd",
+    "iso639_3": "ksd",
+    "durationHours": 9.91
+  },
+  {
+    "rank": 316,
+    "name": "Kuanyama",
+    "id": "kj",
+    "iso639_3": "kua",
+    "durationHours": 9.88
+  },
+  {
+    "rank": 317,
+    "name": "Kui (India)",
+    "id": "uki",
+    "iso639_3": "uki",
+    "durationHours": 10.77
+  },
+  {
+    "rank": 318,
+    "name": "Kulung (Nigeria)",
+    "id": "bbu",
+    "iso639_3": "bbu",
+    "durationHours": 10.39
+  },
+  {
+    "rank": 319,
+    "name": "Kuot",
+    "id": "kto",
+    "iso639_3": "kto",
+    "durationHours": 9.77
+  },
+  {
+    "rank": 320,
+    "name": "Kushi",
+    "id": "kuh",
+    "iso639_3": "kuh",
+    "durationHours": 10.35
+  },
+  {
+    "rank": 321,
+    "name": "Kwambi",
+    "id": "kwm",
+    "iso639_3": "kwm",
+    "durationHours": 9.9
+  },
+  {
+    "rank": 322,
+    "name": "Kwasio",
+    "id": "nmg",
+    "iso639_3": "nmg",
+    "durationHours": 10.39
+  },
+  {
+    "rank": 323,
+    "name": "Lala-Roba",
+    "id": "lla",
+    "iso639_3": "lla",
+    "durationHours": 10.38
+  },
+  {
+    "rank": 324,
+    "name": "Lamang",
+    "id": "hia",
+    "iso639_3": "hia",
+    "durationHours": 11.07
+  },
+  {
+    "rank": 325,
+    "name": "Lao",
+    "id": "lo",
+    "iso639_3": "lao",
+    "durationHours": 7.63
+  },
+  {
+    "rank": 326,
+    "name": "Larike-Wakasihu",
+    "id": "alo",
+    "iso639_3": "alo",
+    "durationHours": 9.97
+  },
+  {
+    "rank": 327,
+    "name": "Lasi",
+    "id": "lss",
+    "iso639_3": "lss",
+    "durationHours": 6.53
+  },
+  {
+    "rank": 328,
+    "name": "Latgalian",
+    "id": "ltg",
+    "iso639_3": "ltg",
+    "durationHours": 27.23
+  },
+  {
+    "rank": 329,
+    "name": "Latvian",
+    "id": "lv",
+    "iso639_3": "lav",
+    "durationHours": 1441.58
+  },
+  {
+    "rank": 330,
+    "name": "Levantine Arabic",
+    "id": "apc",
+    "iso639_3": "apc",
+    "durationHours": 15.65
+  },
+  {
+    "rank": 331,
+    "name": "Liana-Seti",
+    "id": "ste",
+    "iso639_3": "ste",
+    "durationHours": 10.43
+  },
+  {
+    "rank": 332,
+    "name": "Liberia Kpelle",
+    "id": "xpe",
+    "iso639_3": "xpe",
+    "durationHours": 9.5
+  },
+  {
+    "rank": 333,
+    "name": "Liberian English",
+    "id": "lir",
+    "iso639_3": "lir",
+    "durationHours": 10.26
+  },
+  {
+    "rank": 334,
+    "name": "Libyan Arabic",
+    "id": "ayl",
+    "iso639_3": "ayl",
+    "durationHours": 20.13
+  },
+  {
+    "rank": 335,
+    "name": "Ligurian",
+    "id": "lij",
+    "iso639_3": "lij",
+    "durationHours": 15.97
+  },
+  {
+    "rank": 336,
+    "name": "Lijili",
+    "id": "mgi",
+    "iso639_3": "mgi",
+    "durationHours": 10.89
+  },
+  {
+    "rank": 337,
+    "name": "Lingala",
+    "id": "ln",
+    "iso639_3": "lin",
+    "durationHours": 17.99
+  },
+  {
+    "rank": 338,
+    "name": "Lithuanian",
+    "id": "lt",
+    "iso639_3": "lit",
+    "durationHours": 2629.45
+  },
+  {
+    "rank": 339,
+    "name": "Loarki",
+    "id": "lrk",
+    "iso639_3": "lrk",
+    "durationHours": 10.5
+  },
+  {
+    "rank": 340,
+    "name": "Logooli",
+    "id": "rag",
+    "iso639_3": "rag",
+    "durationHours": 9.39
+  },
+  {
+    "rank": 341,
+    "name": "Logudorese Sardinian",
+    "id": "src",
+    "iso639_3": "src",
+    "durationHours": 10.67
+  },
+  {
+    "rank": 342,
+    "name": "Loja Highland Quichua",
+    "id": "qvj",
+    "iso639_3": "qvj",
+    "durationHours": 10.59
+  },
+  {
+    "rank": 343,
+    "name": "Loloda",
+    "id": "loa",
+    "iso639_3": "loa",
+    "durationHours": 9.31
+  },
+  {
+    "rank": 344,
+    "name": "Longuda",
+    "id": "lnu",
+    "iso639_3": "lnu",
+    "durationHours": 10.46
+  },
+  {
+    "rank": 345,
+    "name": "Loxicha Zapotec",
+    "id": "ztp",
+    "iso639_3": "ztp",
+    "durationHours": 9.62
+  },
+  {
+    "rank": 346,
+    "name": "Luba-Lulua",
+    "id": "lua",
+    "iso639_3": "lua",
+    "durationHours": 8.47
+  },
+  {
+    "rank": 347,
+    "name": "Luo",
+    "id": "luo",
+    "iso639_3": "luo",
+    "durationHours": 36.17
+  },
+  {
+    "rank": 348,
+    "name": "Lushai",
+    "id": "lus",
+    "iso639_3": "lus",
+    "durationHours": 20.24
+  },
+  {
+    "rank": 349,
+    "name": "Luxembourgish",
+    "id": "lb",
+    "iso639_3": "ltz",
+    "durationHours": 8.46
+  },
+  {
+    "rank": 350,
+    "name": "Maasina Fulfulde",
+    "id": "ffm",
+    "iso639_3": "ffm",
+    "durationHours": 10.46
+  },
+  {
+    "rank": 351,
+    "name": "Maba (Chad)",
+    "id": "mde",
+    "iso639_3": "mde",
+    "durationHours": 9.5
+  },
+  {
+    "rank": 352,
+    "name": "Macedo-Romanian",
+    "id": "rup",
+    "iso639_3": "rup",
+    "durationHours": 0.02
+  },
+  {
+    "rank": 353,
+    "name": "Macedonian",
+    "id": "mk",
+    "iso639_3": "mkd",
+    "durationHours": 27.21
+  },
+  {
+    "rank": 354,
+    "name": "Mada (Cameroon)",
+    "id": "mxu",
+    "iso639_3": "mxu",
+    "durationHours": 12
+  },
+  {
+    "rank": 355,
+    "name": "Mafa",
+    "id": "maf",
+    "iso639_3": "maf",
+    "durationHours": 9.97
+  },
+  {
+    "rank": 356,
+    "name": "Maithili",
+    "id": "mai",
+    "iso639_3": "mai",
+    "durationHours": 131.37
+  },
+  {
+    "rank": 357,
+    "name": "Malay",
+    "id": "ms",
+    "iso639_3": "msa",
+    "durationHours": 9.57
+  },
+  {
+    "rank": 358,
+    "name": "Malayalam",
+    "id": "ml",
+    "iso639_3": "mal",
+    "durationHours": 166.57
+  },
+  {
+    "rank": 359,
+    "name": "Mali",
+    "id": "gcc",
+    "iso639_3": "gcc",
+    "durationHours": 9.87
+  },
+  {
+    "rank": 360,
+    "name": "Malinaltepec Me'phaa",
+    "id": "tcf",
+    "iso639_3": "tcf",
+    "durationHours": 9.04
+  },
+  {
+    "rank": 361,
+    "name": "Maltese",
+    "id": "mt",
+    "iso639_3": "mlt",
+    "durationHours": 630.29
+  },
+  {
+    "rank": 362,
+    "name": "Mandara",
+    "id": "tbf",
+    "iso639_3": "tbf",
+    "durationHours": 10.01
+  },
+  {
+    "rank": 363,
+    "name": "Mandjak",
+    "id": "mfv",
+    "iso639_3": "mfv",
+    "durationHours": 9.55
+  },
+  {
+    "rank": 364,
+    "name": "Manggarai",
+    "id": "mqy",
+    "iso639_3": "mqy",
+    "durationHours": 10.5
+  },
+  {
+    "rank": 365,
+    "name": "Manipuri",
+    "id": "mni",
+    "iso639_3": "mni",
+    "durationHours": 44.46
+  },
+  {
+    "rank": 366,
+    "name": "Mansoanka",
+    "id": "msw",
+    "iso639_3": "msw",
+    "durationHours": 9.32
+  },
+  {
+    "rank": 367,
+    "name": "Manx",
+    "id": "gv",
+    "iso639_3": "glv",
+    "durationHours": 10.07
+  },
+  {
+    "rank": 368,
+    "name": "Maori",
+    "id": "mi",
+    "iso639_3": "mri",
+    "durationHours": 18.02
+  },
+  {
+    "rank": 369,
+    "name": "Marathi",
+    "id": "mr",
+    "iso639_3": "mar",
+    "durationHours": 156.71
+  },
+  {
+    "rank": 370,
+    "name": "Marghi Central",
+    "id": "mrt",
+    "iso639_3": "mrt",
+    "durationHours": 10.36
+  },
+  {
+    "rank": 371,
+    "name": "Marghi South",
+    "id": "mfm",
+    "iso639_3": "mfm",
+    "durationHours": 10.05
+  },
+  {
+    "rank": 372,
+    "name": "Maria (India)",
+    "id": "mrr",
+    "iso639_3": "mrr",
+    "durationHours": 11
+  },
+  {
+    "rank": 373,
+    "name": "Marwari (Pakistan)",
+    "id": "mve",
+    "iso639_3": "mve",
+    "durationHours": 9.96
+  },
+  {
+    "rank": 374,
+    "name": "Masana",
+    "id": "mcn",
+    "iso639_3": "mcn",
+    "durationHours": 10.09
+  },
+  {
+    "rank": 375,
+    "name": "Masikoro Malagasy",
+    "id": "msh",
+    "iso639_3": "msh",
+    "durationHours": 14.16
+  },
+  {
+    "rank": 376,
+    "name": "Matsés",
+    "id": "mcf",
+    "iso639_3": "mcf",
+    "durationHours": 9.61
+  },
+  {
+    "rank": 377,
+    "name": "Mazaltepec Zapotec",
+    "id": "zpy",
+    "iso639_3": "zpy",
+    "durationHours": 9.47
+  },
+  {
+    "rank": 378,
+    "name": "Mazatlán Mazatec",
+    "id": "vmz",
+    "iso639_3": "vmz",
+    "durationHours": 9.82
+  },
+  {
+    "rank": 379,
+    "name": "Mazatlán Mixe",
+    "id": "mzl",
+    "iso639_3": "mzl",
+    "durationHours": 10.05
+  },
+  {
+    "rank": 380,
+    "name": "Mbe",
+    "id": "mfo",
+    "iso639_3": "mfo",
+    "durationHours": 10.24
+  },
+  {
+    "rank": 381,
+    "name": "Mbo (Cameroon)",
+    "id": "mbo",
+    "iso639_3": "mbo",
+    "durationHours": 9.51
+  },
+  {
+    "rank": 382,
+    "name": "Mbum",
+    "id": "mdd",
+    "iso639_3": "mdd",
+    "durationHours": 9.82
+  },
+  {
+    "rank": 383,
+    "name": "Medumba",
+    "id": "byv",
+    "iso639_3": "byv",
+    "durationHours": 10.95
+  },
+  {
+    "rank": 384,
+    "name": "Mekeo",
+    "id": "mek",
+    "iso639_3": "mek",
+    "durationHours": 9.18
+  },
+  {
+    "rank": 385,
+    "name": "Meru",
+    "id": "mer",
+    "iso639_3": "mer",
+    "durationHours": 9.89
+  },
+  {
+    "rank": 386,
+    "name": "Mesopotamian Arabic",
+    "id": "acm",
+    "iso639_3": "acm",
+    "durationHours": 3.78
+  },
+  {
+    "rank": 387,
+    "name": "Mewari",
+    "id": "mtr",
+    "iso639_3": "mtr",
+    "durationHours": 10.58
+  },
+  {
+    "rank": 388,
+    "name": "Min Nan Chinese",
+    "id": "nan",
+    "iso639_3": "nan",
+    "durationHours": 17.55
+  },
+  {
+    "rank": 389,
+    "name": "Mingrelian",
+    "id": "xmf",
+    "iso639_3": "xmf",
+    "durationHours": 11.47
+  },
+  {
+    "rank": 390,
+    "name": "Mitlatongo Mixtec",
+    "id": "vmm",
+    "iso639_3": "vmm",
+    "durationHours": 9.95
+  },
+  {
+    "rank": 391,
+    "name": "Miya",
+    "id": "mkf",
+    "iso639_3": "mkf",
+    "durationHours": 10.16
+  },
+  {
+    "rank": 392,
+    "name": "Mokpwe",
+    "id": "bri",
+    "iso639_3": "bri",
+    "durationHours": 7.53
+  },
+  {
+    "rank": 393,
+    "name": "Moksha",
+    "id": "mdf",
+    "iso639_3": "mdf",
+    "durationHours": 0.47
+  },
+  {
+    "rank": 394,
+    "name": "Mom Jango",
+    "id": "ver",
+    "iso639_3": "ver",
+    "durationHours": 10.93
+  },
+  {
+    "rank": 395,
+    "name": "Mongolian",
+    "id": "mn",
+    "iso639_3": "mon",
+    "durationHours": 269.08
+  },
+  {
+    "rank": 396,
+    "name": "Moroccan Arabic",
+    "id": "ary",
+    "iso639_3": "ary",
+    "durationHours": 104.67
+  },
+  {
+    "rank": 397,
+    "name": "Motu",
+    "id": "meu",
+    "iso639_3": "meu",
+    "durationHours": 9.88
+  },
+  {
+    "rank": 398,
+    "name": "Mpiemo",
+    "id": "mcx",
+    "iso639_3": "mcx",
+    "durationHours": 9.88
+  },
+  {
+    "rank": 399,
+    "name": "Mpumpong",
+    "id": "mgg",
+    "iso639_3": "mgg",
+    "durationHours": 4.94
+  },
+  {
+    "rank": 400,
+    "name": "Mundang",
+    "id": "mua",
+    "iso639_3": "mua",
+    "durationHours": 9.2
+  },
+  {
+    "rank": 401,
+    "name": "Mungaka",
+    "id": "mhk",
+    "iso639_3": "mhk",
+    "durationHours": 7.53
+  },
+  {
+    "rank": 402,
+    "name": "Musey",
+    "id": "mse",
+    "iso639_3": "mse",
+    "durationHours": 7.21
+  },
+  {
+    "rank": 403,
+    "name": "Musgu",
+    "id": "mug",
+    "iso639_3": "mug",
+    "durationHours": 4.74
+  },
+  {
+    "rank": 404,
+    "name": "Musi",
+    "id": "mui",
+    "iso639_3": "mui",
+    "durationHours": 10.52
+  },
+  {
+    "rank": 405,
+    "name": "Naba",
+    "id": "mne",
+    "iso639_3": "mne",
+    "durationHours": 10.37
+  },
+  {
+    "rank": 406,
+    "name": "Najdi Arabic",
+    "id": "ars",
+    "iso639_3": "ars",
+    "durationHours": 203.54
+  },
+  {
+    "rank": 407,
+    "name": "Nalik",
+    "id": "nal",
+    "iso639_3": "nal",
+    "durationHours": 10.33
+  },
+  {
+    "rank": 408,
+    "name": "Nawdm",
+    "id": "nmz",
+    "iso639_3": "nmz",
+    "durationHours": 6.3
+  },
+  {
+    "rank": 409,
+    "name": "Ndonga",
+    "id": "ng",
+    "iso639_3": "ndo",
+    "durationHours": 9.08
+  },
+  {
+    "rank": 410,
+    "name": "Neapolitan",
+    "id": "nap",
+    "iso639_3": "nap",
+    "durationHours": 9.97
+  },
+  {
+    "rank": 411,
+    "name": "Nepali",
+    "id": "npi",
+    "iso639_3": "npi",
+    "durationHours": 171.5
+  },
+  {
+    "rank": 412,
+    "name": "Ngamo",
+    "id": "nbh",
+    "iso639_3": "nbh",
+    "durationHours": 10.04
+  },
+  {
+    "rank": 413,
+    "name": "Ngas",
+    "id": "anc",
+    "iso639_3": "anc",
+    "durationHours": 10.14
+  },
+  {
+    "rank": 414,
+    "name": "Ngiemboon",
+    "id": "nnh",
+    "iso639_3": "nnh",
+    "durationHours": 16.15
+  },
+  {
+    "rank": 415,
+    "name": "Ngizim",
+    "id": "ngi",
+    "iso639_3": "ngi",
+    "durationHours": 10.06
+  },
+  {
+    "rank": 416,
+    "name": "Ngomba",
+    "id": "jgo",
+    "iso639_3": "jgo",
+    "durationHours": 10.15
+  },
+  {
+    "rank": 417,
+    "name": "Ngombale",
+    "id": "nla",
+    "iso639_3": "nla",
+    "durationHours": 8.79
+  },
+  {
+    "rank": 418,
+    "name": "Nigerian Fulfulde",
+    "id": "fuv",
+    "iso639_3": "fuv",
+    "durationHours": 9.97
+  },
+  {
+    "rank": 419,
+    "name": "Nigerian Pidgin",
+    "id": "pcm",
+    "iso639_3": "pcm",
+    "durationHours": 11.04
+  },
+  {
+    "rank": 420,
+    "name": "Nimadi",
+    "id": "noe",
+    "iso639_3": "noe",
+    "durationHours": 11.12
+  },
+  {
+    "rank": 421,
+    "name": "Nobiin",
+    "id": "fia",
+    "iso639_3": "fia",
+    "durationHours": 9.96
+  },
+  {
+    "rank": 422,
+    "name": "North Mesopotamian Arabic",
+    "id": "ayp",
+    "iso639_3": "ayp",
+    "durationHours": 10.92
+  },
+  {
+    "rank": 423,
+    "name": "North Moluccan Malay",
+    "id": "max",
+    "iso639_3": "max",
+    "durationHours": 9.43
+  },
+  {
+    "rank": 424,
+    "name": "Northern Betsimisaraka Malagasy",
+    "id": "bmm",
+    "iso639_3": "bmm",
+    "durationHours": 19.12
+  },
+  {
+    "rank": 425,
+    "name": "Northern Hindko",
+    "id": "hno",
+    "iso639_3": "hno",
+    "durationHours": 20.04
+  },
+  {
+    "rank": 426,
+    "name": "Northern Kurdish",
+    "id": "kmr",
+    "iso639_3": "kmr",
+    "durationHours": 69.59
+  },
+  {
+    "rank": 427,
+    "name": "Northern Pame",
+    "id": "pmq",
+    "iso639_3": "pmq",
+    "durationHours": 10.24
+  },
+  {
+    "rank": 428,
+    "name": "Northern Pashto",
+    "id": "pbu",
+    "iso639_3": "pbu",
+    "durationHours": 11.03
+  },
+  {
+    "rank": 429,
+    "name": "Northern Uzbek",
+    "id": "uzn",
+    "iso639_3": "uzn",
+    "durationHours": 15.23
+  },
+  {
+    "rank": 430,
+    "name": "Northwest Gbaya",
+    "id": "gya",
+    "iso639_3": "gya",
+    "durationHours": 8.45
+  },
+  {
+    "rank": 431,
+    "name": "Norwegian",
+    "id": "no",
+    "iso639_3": "nor",
+    "durationHours": 3849.8
+  },
+  {
+    "rank": 432,
+    "name": "Norwegian Bokmål",
+    "id": "nb",
+    "iso639_3": "nob",
+    "durationHours": 12.7
+  },
+  {
+    "rank": 433,
+    "name": "Norwegian Nynorsk",
+    "id": "nn",
+    "iso639_3": "nno",
+    "durationHours": 1.54
+  },
+  {
+    "rank": 434,
+    "name": "Notsi",
+    "id": "ncf",
+    "iso639_3": "ncf",
+    "durationHours": 9.84
+  },
+  {
+    "rank": 435,
+    "name": "Nyankpa",
+    "id": "yes",
+    "iso639_3": "yes",
+    "durationHours": 10.26
+  },
+  {
+    "rank": 436,
+    "name": "Nyungwe",
+    "id": "nyu",
+    "iso639_3": "nyu",
+    "durationHours": 8.98
+  },
+  {
+    "rank": 437,
+    "name": "Nzanyi",
+    "id": "nja",
+    "iso639_3": "nja",
+    "durationHours": 10.02
+  },
+  {
+    "rank": 438,
+    "name": "Nüpode Huitoto",
+    "id": "hux",
+    "iso639_3": "hux",
+    "durationHours": 9.04
+  },
+  {
+    "rank": 439,
+    "name": "Occitan",
+    "id": "oc",
+    "iso639_3": "oci",
+    "durationHours": 16.8
+  },
+  {
+    "rank": 440,
+    "name": "Od",
+    "id": "odk",
+    "iso639_3": "odk",
+    "durationHours": 20.26
+  },
+  {
+    "rank": 441,
+    "name": "Odia",
+    "id": "ory",
+    "iso639_3": "ory",
+    "durationHours": 144.81
+  },
+  {
+    "rank": 442,
+    "name": "Odual",
+    "id": "odu",
+    "iso639_3": "odu",
+    "durationHours": 10.57
+  },
+  {
+    "rank": 443,
+    "name": "Omani Arabic",
+    "id": "acx",
+    "iso639_3": "acx",
+    "durationHours": 22.03
+  },
+  {
+    "rank": 444,
+    "name": "Orizaba Nahuatl",
+    "id": "nlv",
+    "iso639_3": "nlv",
+    "durationHours": 11.42
+  },
+  {
+    "rank": 445,
+    "name": "Orma",
+    "id": "orc",
+    "iso639_3": "orc",
+    "durationHours": 22.01
+  },
+  {
+    "rank": 446,
+    "name": "Ormuri",
+    "id": "oru",
+    "iso639_3": "oru",
+    "durationHours": 16.74
+  },
+  {
+    "rank": 447,
+    "name": "Oromo",
+    "id": "om",
+    "iso639_3": "orm",
+    "durationHours": 6.6
+  },
+  {
+    "rank": 448,
+    "name": "Pahari-Potwari",
+    "id": "phr",
+    "iso639_3": "phr",
+    "durationHours": 24.03
+  },
+  {
+    "rank": 449,
+    "name": "Paiwan",
+    "id": "pwn",
+    "iso639_3": "pwn",
+    "durationHours": 13.76
+  },
+  {
+    "rank": 450,
+    "name": "Panjabi",
+    "id": "pa",
+    "iso639_3": "pan",
+    "durationHours": 147.37
+  },
+  {
+    "rank": 451,
+    "name": "Papuan Malay",
+    "id": "pmy",
+    "iso639_3": "pmy",
+    "durationHours": 10.17
+  },
+  {
+    "rank": 452,
+    "name": "Parkari Koli",
+    "id": "kvx",
+    "iso639_3": "kvx",
+    "durationHours": 11.04
+  },
+  {
+    "rank": 453,
+    "name": "Pedi",
+    "id": "nso",
+    "iso639_3": "nso",
+    "durationHours": 12.64
+  },
+  {
+    "rank": 454,
+    "name": "Pero",
+    "id": "pip",
+    "iso639_3": "pip",
+    "durationHours": 9.85
+  },
+  {
+    "rank": 455,
+    "name": "Persian",
+    "id": "fa",
+    "iso639_3": "fas",
+    "durationHours": 366.07
+  },
+  {
+    "rank": 456,
+    "name": "Petats",
+    "id": "pex",
+    "iso639_3": "pex",
+    "durationHours": 10.2
+  },
+  {
+    "rank": 457,
+    "name": "Phalura",
+    "id": "phl",
+    "iso639_3": "phl",
+    "durationHours": 20.69
+  },
+  {
+    "rank": 458,
+    "name": "Piemontese",
+    "id": "pms",
+    "iso639_3": "pms",
+    "durationHours": 16.01
+  },
+  {
+    "rank": 459,
+    "name": "Piya-Kwonci",
+    "id": "piy",
+    "iso639_3": "piy",
+    "durationHours": 10.38
+  },
+  {
+    "rank": 460,
+    "name": "Plateau Malagasy",
+    "id": "plt",
+    "iso639_3": "plt",
+    "durationHours": 19.39
+  },
+  {
+    "rank": 461,
+    "name": "Polish",
+    "id": "pl",
+    "iso639_3": "pol",
+    "durationHours": 911.68
+  },
+  {
+    "rank": 462,
+    "name": "Poqomam",
+    "id": "poc",
+    "iso639_3": "poc",
+    "durationHours": 9.63
+  },
+  {
+    "rank": 463,
+    "name": "Portuguese",
+    "id": "pt",
+    "iso639_3": "por",
+    "durationHours": 16855.05
+  },
+  {
+    "rank": 464,
+    "name": "Pulaar",
+    "id": "fuc",
+    "iso639_3": "fuc",
+    "durationHours": 14.77
+  },
+  {
+    "rank": 465,
+    "name": "Pular",
+    "id": "fuf",
+    "iso639_3": "fuf",
+    "durationHours": 13.77
+  },
+  {
+    "rank": 466,
+    "name": "Puno Quechua",
+    "id": "qxp",
+    "iso639_3": "qxp",
+    "durationHours": 9.81
+  },
+  {
+    "rank": 467,
+    "name": "Pushto",
+    "id": "ps",
+    "iso639_3": "pus",
+    "durationHours": 88.62
+  },
+  {
+    "rank": 468,
+    "name": "Pökoot",
+    "id": "pko",
+    "iso639_3": "pko",
+    "durationHours": 10.4
+  },
+  {
+    "rank": 469,
+    "name": "Qaqet",
+    "id": "byx",
+    "iso639_3": "byx",
+    "durationHours": 9.79
+  },
+  {
+    "rank": 470,
+    "name": "Quiotepec Chinantec",
+    "id": "chq",
+    "iso639_3": "chq",
+    "durationHours": 9.76
+  },
+  {
+    "rank": 471,
+    "name": "Rana Tharu",
+    "id": "thr",
+    "iso639_3": "thr",
+    "durationHours": 9.99
+  },
+  {
+    "rank": 472,
+    "name": "Rangi",
+    "id": "lag",
+    "iso639_3": "lag",
+    "durationHours": 9.47
+  },
+  {
+    "rank": 473,
+    "name": "Rapoisi",
+    "id": "kyx",
+    "iso639_3": "kyx",
+    "durationHours": 9.17
+  },
+  {
+    "rank": 474,
+    "name": "Ratahan",
+    "id": "rth",
+    "iso639_3": "rth",
+    "durationHours": 9.34
+  },
+  {
+    "rank": 475,
+    "name": "Rayón Zoque",
+    "id": "zor",
+    "iso639_3": "zor",
+    "durationHours": 9.04
+  },
+  {
+    "rank": 476,
+    "name": "Romanian",
+    "id": "ro",
+    "iso639_3": "ron",
+    "durationHours": 70.23
+  },
+  {
+    "rank": 477,
+    "name": "Romansh",
+    "id": "rm",
+    "iso639_3": "roh",
+    "durationHours": 9.21
+  },
+  {
+    "rank": 478,
+    "name": "Rombo",
+    "id": "rof",
+    "iso639_3": "rof",
+    "durationHours": 18.9
+  },
+  {
+    "rank": 479,
+    "name": "Rotokas",
+    "id": "roo",
+    "iso639_3": "roo",
+    "durationHours": 9.07
+  },
+  {
+    "rank": 480,
+    "name": "Rukai",
+    "id": "dru",
+    "iso639_3": "dru",
+    "durationHours": 9.26
+  },
+  {
+    "rank": 481,
+    "name": "Russian",
+    "id": "ru",
+    "iso639_3": "rus",
+    "durationHours": 20338.5
+  },
+  {
+    "rank": 482,
+    "name": "Sacapulteco",
+    "id": "quv",
+    "iso639_3": "quv",
+    "durationHours": 8.9
+  },
+  {
+    "rank": 483,
+    "name": "Saidi Arabic",
+    "id": "aec",
+    "iso639_3": "aec",
+    "durationHours": 9.28
+  },
+  {
+    "rank": 484,
+    "name": "Sakalava Malagasy",
+    "id": "skg",
+    "iso639_3": "skg",
+    "durationHours": 9.02
+  },
+  {
+    "rank": 485,
+    "name": "Sakizaya",
+    "id": "szy",
+    "iso639_3": "szy",
+    "durationHours": 11.47
+  },
+  {
+    "rank": 486,
+    "name": "Saleman",
+    "id": "sau",
+    "iso639_3": "sau",
+    "durationHours": 10.53
+  },
+  {
+    "rank": 487,
+    "name": "Samba Daka",
+    "id": "ccg",
+    "iso639_3": "ccg",
+    "durationHours": 10.11
+  },
+  {
+    "rank": 488,
+    "name": "Samba Leko",
+    "id": "ndi",
+    "iso639_3": "ndi",
+    "durationHours": 11.27
+  },
+  {
+    "rank": 489,
+    "name": "San Felipe Otlaltepec Popoloca",
+    "id": "pow",
+    "iso639_3": "pow",
+    "durationHours": 8.84
+  },
+  {
+    "rank": 490,
+    "name": "San Francisco Del Mar Huave",
+    "id": "hue",
+    "iso639_3": "hue",
+    "durationHours": 9.45
+  },
+  {
+    "rank": 491,
+    "name": "San Juan Atzingo Popoloca",
+    "id": "poe",
+    "iso639_3": "poe",
+    "durationHours": 10.01
+  },
+  {
+    "rank": 492,
+    "name": "San Martín Itunyoso Triqui",
+    "id": "trq",
+    "iso639_3": "trq",
+    "durationHours": 8.29
+  },
+  {
+    "rank": 493,
+    "name": "San Miguel El Grande Mixtec",
+    "id": "mig",
+    "iso639_3": "mig",
+    "durationHours": 9.66
+  },
+  {
+    "rank": 494,
+    "name": "Sansi",
+    "id": "ssi",
+    "iso639_3": "ssi",
+    "durationHours": 10.47
+  },
+  {
+    "rank": 495,
+    "name": "Sanskrit",
+    "id": "sa",
+    "iso639_3": "san",
+    "durationHours": 84.44
+  },
+  {
+    "rank": 496,
+    "name": "Santa Ana de Tusi Pasco Quechua",
+    "id": "qxt",
+    "iso639_3": "qxt",
+    "durationHours": 10.05
+  },
+  {
+    "rank": 497,
+    "name": "Santa Catarina Albarradas Zapotec",
+    "id": "ztn",
+    "iso639_3": "ztn",
+    "durationHours": 10.02
+  },
+  {
+    "rank": 498,
+    "name": "Santali",
+    "id": "sat",
+    "iso639_3": "sat",
+    "durationHours": 98.37
+  },
+  {
+    "rank": 499,
+    "name": "Santiago del Estero Quichua",
+    "id": "qus",
+    "iso639_3": "qus",
+    "durationHours": 9.55
+  },
+  {
+    "rank": 500,
+    "name": "Saposa",
+    "id": "sps",
+    "iso639_3": "sps",
+    "durationHours": 9.81
+  },
+  {
+    "rank": 501,
+    "name": "Saraiki",
+    "id": "skr",
+    "iso639_3": "skr",
+    "durationHours": 4.13
+  },
+  {
+    "rank": 502,
+    "name": "Sardinian",
+    "id": "sc",
+    "iso639_3": "srd",
+    "durationHours": 2.77
+  },
+  {
+    "rank": 503,
+    "name": "Saya",
+    "id": "say",
+    "iso639_3": "say",
+    "durationHours": 10.02
+  },
+  {
+    "rank": 504,
+    "name": "Sediq",
+    "id": "trv",
+    "iso639_3": "trv",
+    "durationHours": 7.77
+  },
+  {
+    "rank": 505,
+    "name": "Serbian",
+    "id": "sr",
+    "iso639_3": "srp",
+    "durationHours": 1855.33
+  },
+  {
+    "rank": 506,
+    "name": "Seri",
+    "id": "sei",
+    "iso639_3": "sei",
+    "durationHours": 9.81
+  },
+  {
+    "rank": 507,
+    "name": "Shina",
+    "id": "scl",
+    "iso639_3": "scl",
+    "durationHours": 9.84
+  },
+  {
+    "rank": 508,
+    "name": "Shona",
+    "id": "sn",
+    "iso639_3": "sna",
+    "durationHours": 9.96
+  },
+  {
+    "rank": 509,
+    "name": "Siar-Lak",
+    "id": "sjr",
+    "iso639_3": "sjr",
+    "durationHours": 9.87
+  },
+  {
+    "rank": 510,
+    "name": "Sibe",
+    "id": "nco",
+    "iso639_3": "nco",
+    "durationHours": 9.96
+  },
+  {
+    "rank": 511,
+    "name": "Sicilian",
+    "id": "scn",
+    "iso639_3": "scn",
+    "durationHours": 13.35
+  },
+  {
+    "rank": 512,
+    "name": "Sihuas Ancash Quechua",
+    "id": "qws",
+    "iso639_3": "qws",
+    "durationHours": 10.18
+  },
+  {
+    "rank": 513,
+    "name": "Sikkimese",
+    "id": "sip",
+    "iso639_3": "sip",
+    "durationHours": 10.07
+  },
+  {
+    "rank": 514,
+    "name": "Sinaugoro",
+    "id": "snc",
+    "iso639_3": "snc",
+    "durationHours": 10.38
+  },
+  {
+    "rank": 515,
+    "name": "Sindhi",
+    "id": "sd",
+    "iso639_3": "snd",
+    "durationHours": 46.27
+  },
+  {
+    "rank": 516,
+    "name": "Sindhi Bhil",
+    "id": "sbn",
+    "iso639_3": "sbn",
+    "durationHours": 10.53
+  },
+  {
+    "rank": 517,
+    "name": "Sinhala",
+    "id": "si",
+    "iso639_3": "sin",
+    "durationHours": 11.98
+  },
+  {
+    "rank": 518,
+    "name": "Sinicahua Mixtec",
+    "id": "xti",
+    "iso639_3": "xti",
+    "durationHours": 9.5
+  },
+  {
+    "rank": 519,
+    "name": "Sipacapense",
+    "id": "qum",
+    "iso639_3": "qum",
+    "durationHours": 9.37
+  },
+  {
+    "rank": 520,
+    "name": "Siwai",
+    "id": "siw",
+    "iso639_3": "siw",
+    "durationHours": 10.47
+  },
+  {
+    "rank": 521,
+    "name": "Slovak",
+    "id": "sk",
+    "iso639_3": "slk",
+    "durationHours": 2478.46
+  },
+  {
+    "rank": 522,
+    "name": "Slovenian",
+    "id": "sl",
+    "iso639_3": "slv",
+    "durationHours": 1172.61
+  },
+  {
+    "rank": 523,
+    "name": "Solos",
+    "id": "sol",
+    "iso639_3": "sol",
+    "durationHours": 9.95
+  },
+  {
+    "rank": 524,
+    "name": "Somali",
+    "id": "so",
+    "iso639_3": "som",
+    "durationHours": 13.22
+  },
+  {
+    "rank": 525,
+    "name": "Soninke",
+    "id": "snk",
+    "iso639_3": "snk",
+    "durationHours": 10.04
+  },
+  {
+    "rank": 526,
+    "name": "South Giziga",
+    "id": "giz",
+    "iso639_3": "giz",
+    "durationHours": 10.03
+  },
+  {
+    "rank": 527,
+    "name": "South Ucayali Ashéninka",
+    "id": "cpy",
+    "iso639_3": "cpy",
+    "durationHours": 9.15
+  },
+  {
+    "rank": 528,
+    "name": "Southeastern Nochixtlán Mixtec",
+    "id": "mxy",
+    "iso639_3": "mxy",
+    "durationHours": 9.48
+  },
+  {
+    "rank": 529,
+    "name": "Southern Betsimisaraka Malagasy",
+    "id": "bzc",
+    "iso639_3": "bzc",
+    "durationHours": 17.45
+  },
+  {
+    "rank": 530,
+    "name": "Southern Pashto",
+    "id": "pbt",
+    "iso639_3": "pbt",
+    "durationHours": 11.6
+  },
+  {
+    "rank": 531,
+    "name": "Southern Pastaza Quechua",
+    "id": "qup",
+    "iso639_3": "qup",
+    "durationHours": 11.13
+  },
+  {
+    "rank": 532,
+    "name": "Soyaltepec Mazatec",
+    "id": "vmp",
+    "iso639_3": "vmp",
+    "durationHours": 10.17
+  },
+  {
+    "rank": 533,
+    "name": "Spanish",
+    "id": "es",
+    "iso639_3": "spa",
+    "durationHours": 27559.74
+  },
+  {
+    "rank": 534,
+    "name": "Standard Arabic",
+    "id": "arb",
+    "iso639_3": "arb",
+    "durationHours": 1483.53
+  },
+  {
+    "rank": 535,
+    "name": "Standard Moroccan Tamazight",
+    "id": "zgh",
+    "iso639_3": "zgh",
+    "durationHours": 1.19
+  },
+  {
+    "rank": 536,
+    "name": "Sudanese Arabic",
+    "id": "apd",
+    "iso639_3": "apd",
+    "durationHours": 9.93
+  },
+  {
+    "rank": 537,
+    "name": "Sulka",
+    "id": "sua",
+    "iso639_3": "sua",
+    "durationHours": 10.12
+  },
+  {
+    "rank": 538,
+    "name": "Svan",
+    "id": "sva",
+    "iso639_3": "sva",
+    "durationHours": 15.11
+  },
+  {
+    "rank": 539,
+    "name": "Swahili",
+    "id": "sw",
+    "iso639_3": "swa",
+    "durationHours": 418.41
+  },
+  {
+    "rank": 540,
+    "name": "Swedish",
+    "id": "sv",
+    "iso639_3": "swe",
+    "durationHours": 2453.14
+  },
+  {
+    "rank": 541,
+    "name": "Tae'",
+    "id": "rob",
+    "iso639_3": "rob",
+    "durationHours": 9.02
+  },
+  {
+    "rank": 542,
+    "name": "Tahaggart Tamahaq",
+    "id": "thv",
+    "iso639_3": "thv",
+    "durationHours": 4.25
+  },
+  {
+    "rank": 543,
+    "name": "Taita",
+    "id": "dav",
+    "iso639_3": "dav",
+    "durationHours": 9.12
+  },
+  {
+    "rank": 544,
+    "name": "Tajik",
+    "id": "tg",
+    "iso639_3": "tgk",
+    "durationHours": 9.23
+  },
+  {
+    "rank": 545,
+    "name": "Tamil",
+    "id": "ta",
+    "iso639_3": "tam",
+    "durationHours": 423.09
+  },
+  {
+    "rank": 546,
+    "name": "Tandroy-Mahafaly Malagasy",
+    "id": "tdx",
+    "iso639_3": "tdx",
+    "durationHours": 3.81
+  },
+  {
+    "rank": 547,
+    "name": "Tangale",
+    "id": "tan",
+    "iso639_3": "tan",
+    "durationHours": 10.14
+  },
+  {
+    "rank": 548,
+    "name": "Tanosy Malagasy",
+    "id": "txy",
+    "iso639_3": "txy",
+    "durationHours": 12.07
+  },
+  {
+    "rank": 549,
+    "name": "Tarok",
+    "id": "yer",
+    "iso639_3": "yer",
+    "durationHours": 10.08
+  },
+  {
+    "rank": 550,
+    "name": "Tatar",
+    "id": "tt",
+    "iso639_3": "tat",
+    "durationHours": 30.03
+  },
+  {
+    "rank": 551,
+    "name": "Tedaga",
+    "id": "tuq",
+    "iso639_3": "tuq",
+    "durationHours": 10
+  },
+  {
+    "rank": 552,
+    "name": "Telugu",
+    "id": "te",
+    "iso639_3": "tel",
+    "durationHours": 230.21
+  },
+  {
+    "rank": 553,
+    "name": "Tem",
+    "id": "kdh",
+    "iso639_3": "kdh",
+    "durationHours": 4.07
+  },
+  {
+    "rank": 554,
+    "name": "Teop",
+    "id": "tio",
+    "iso639_3": "tio",
+    "durationHours": 9.85
+  },
+  {
+    "rank": 555,
+    "name": "Tepeuxila Cuicatec",
+    "id": "cux",
+    "iso639_3": "cux",
+    "durationHours": 7.83
+  },
+  {
+    "rank": 556,
+    "name": "Tepinapa Chinantec",
+    "id": "cte",
+    "iso639_3": "cte",
+    "durationHours": 9.54
+  },
+  {
+    "rank": 557,
+    "name": "Tera",
+    "id": "ttr",
+    "iso639_3": "ttr",
+    "durationHours": 9.89
+  },
+  {
+    "rank": 558,
+    "name": "Terei",
+    "id": "buo",
+    "iso639_3": "buo",
+    "durationHours": 9.48
+  },
+  {
+    "rank": 559,
+    "name": "Termanu",
+    "id": "twu",
+    "iso639_3": "twu",
+    "durationHours": 11.45
+  },
+  {
+    "rank": 560,
+    "name": "Tesaka Malagasy",
+    "id": "tkg",
+    "iso639_3": "tkg",
+    "durationHours": 17.86
+  },
+  {
+    "rank": 561,
+    "name": "Tetelcingo Nahuatl",
+    "id": "nhg",
+    "iso639_3": "nhg",
+    "durationHours": 8.92
+  },
+  {
+    "rank": 562,
+    "name": "Teutila Cuicatec",
+    "id": "cut",
+    "iso639_3": "cut",
+    "durationHours": 8.04
+  },
+  {
+    "rank": 563,
+    "name": "Thai",
+    "id": "th",
+    "iso639_3": "tha",
+    "durationHours": 10499.77
+  },
+  {
+    "rank": 564,
+    "name": "Tibetan",
+    "id": "bo",
+    "iso639_3": "bod",
+    "durationHours": 82.27
+  },
+  {
+    "rank": 565,
+    "name": "Tidaá Mixtec",
+    "id": "mtx",
+    "iso639_3": "mtx",
+    "durationHours": 9.09
+  },
+  {
+    "rank": 566,
+    "name": "Tidore",
+    "id": "tvo",
+    "iso639_3": "tvo",
+    "durationHours": 10.31
+  },
+  {
+    "rank": 567,
+    "name": "Tigak",
+    "id": "tgc",
+    "iso639_3": "tgc",
+    "durationHours": 9.71
+  },
+  {
+    "rank": 568,
+    "name": "Tigre",
+    "id": "tig",
+    "iso639_3": "tig",
+    "durationHours": 7.49
+  },
+  {
+    "rank": 569,
+    "name": "Tigrinya",
+    "id": "ti",
+    "iso639_3": "tir",
+    "durationHours": 0.08
+  },
+  {
+    "rank": 570,
+    "name": "Tilquiapan Zapotec",
+    "id": "zts",
+    "iso639_3": "zts",
+    "durationHours": 9.33
+  },
+  {
+    "rank": 571,
+    "name": "Tinputz",
+    "id": "tpz",
+    "iso639_3": "tpz",
+    "durationHours": 9.33
+  },
+  {
+    "rank": 572,
+    "name": "Tlacoapa Me'phaa",
+    "id": "tpl",
+    "iso639_3": "tpl",
+    "durationHours": 9.28
+  },
+  {
+    "rank": 573,
+    "name": "Tlacoatzintepec Chinantec",
+    "id": "ctl",
+    "iso639_3": "ctl",
+    "durationHours": 10.04
+  },
+  {
+    "rank": 574,
+    "name": "Tlingit",
+    "id": "tli",
+    "iso639_3": "tli",
+    "durationHours": 0.41
+  },
+  {
+    "rank": 575,
+    "name": "Toki Pona",
+    "id": "tok",
+    "iso639_3": "tok",
+    "durationHours": 13.51
+  },
+  {
+    "rank": 576,
+    "name": "Tomoip",
+    "id": "tqp",
+    "iso639_3": "tqp",
+    "durationHours": 10.1
+  },
+  {
+    "rank": 577,
+    "name": "Tondano",
+    "id": "tdn",
+    "iso639_3": "tdn",
+    "durationHours": 9.14
+  },
+  {
+    "rank": 578,
+    "name": "Tonsea",
+    "id": "txs",
+    "iso639_3": "txs",
+    "durationHours": 9.32
+  },
+  {
+    "rank": 579,
+    "name": "Tooro",
+    "id": "ttj",
+    "iso639_3": "ttj",
+    "durationHours": 10.31
+  },
+  {
+    "rank": 580,
+    "name": "Torau",
+    "id": "ttu",
+    "iso639_3": "ttu",
+    "durationHours": 9.87
+  },
+  {
+    "rank": 581,
+    "name": "Torwali",
+    "id": "trw",
+    "iso639_3": "trw",
+    "durationHours": 14.98
+  },
+  {
+    "rank": 582,
+    "name": "Tsimihety Malagasy",
+    "id": "xmw",
+    "iso639_3": "xmw",
+    "durationHours": 11.53
+  },
+  {
+    "rank": 583,
+    "name": "Tsotso",
+    "id": "lto",
+    "iso639_3": "lto",
+    "durationHours": 9.77
+  },
+  {
+    "rank": 584,
+    "name": "Tswana",
+    "id": "tn",
+    "iso639_3": "tsn",
+    "durationHours": 4.24
+  },
+  {
+    "rank": 585,
+    "name": "Tugen",
+    "id": "tuy",
+    "iso639_3": "tuy",
+    "durationHours": 8.79
+  },
+  {
+    "rank": 586,
+    "name": "Tuki",
+    "id": "bag",
+    "iso639_3": "bag",
+    "durationHours": 10.97
+  },
+  {
+    "rank": 587,
+    "name": "Tula",
+    "id": "tul",
+    "iso639_3": "tul",
+    "durationHours": 9.79
+  },
+  {
+    "rank": 588,
+    "name": "Tulu",
+    "id": "tcy",
+    "iso639_3": "tcy",
+    "durationHours": 11.72
+  },
+  {
+    "rank": 589,
+    "name": "Tunen",
+    "id": "tvu",
+    "iso639_3": "tvu",
+    "durationHours": 9.85
+  },
+  {
+    "rank": 590,
+    "name": "Tungag",
+    "id": "lcm",
+    "iso639_3": "lcm",
+    "durationHours": 9.77
+  },
+  {
+    "rank": 591,
+    "name": "Tunisian Arabic",
+    "id": "aeb",
+    "iso639_3": "aeb",
+    "durationHours": 21.63
+  },
+  {
+    "rank": 592,
+    "name": "Tupuri",
+    "id": "tui",
+    "iso639_3": "tui",
+    "durationHours": 9.26
+  },
+  {
+    "rank": 593,
+    "name": "Turkana",
+    "id": "tuv",
+    "iso639_3": "tuv",
+    "durationHours": 10.17
+  },
+  {
+    "rank": 594,
+    "name": "Turkish",
+    "id": "tr",
+    "iso639_3": "tur",
+    "durationHours": 125.36
+  },
+  {
+    "rank": 595,
+    "name": "Turkmen",
+    "id": "tk",
+    "iso639_3": "tuk",
+    "durationHours": 2.86
+  },
+  {
+    "rank": 596,
+    "name": "Tututepec Mixtec",
+    "id": "mtu",
+    "iso639_3": "mtu",
+    "durationHours": 10.13
+  },
+  {
+    "rank": 597,
+    "name": "Twi",
+    "id": "tw",
+    "iso639_3": "twi",
+    "durationHours": 0.25
+  },
+  {
+    "rank": 598,
+    "name": "Ubaghara",
+    "id": "byc",
+    "iso639_3": "byc",
+    "durationHours": 11.11
+  },
+  {
+    "rank": 599,
+    "name": "Uighur",
+    "id": "ug",
+    "iso639_3": "uig",
+    "durationHours": 428.77
+  },
+  {
+    "rank": 600,
+    "name": "Ukrainian",
+    "id": "uk",
+    "iso639_3": "ukr",
+    "durationHours": 1851.97
+  },
+  {
+    "rank": 601,
+    "name": "Umbundu",
+    "id": "umb",
+    "iso639_3": "umb",
+    "durationHours": 10.59
+  },
+  {
+    "rank": 602,
+    "name": "Upper Sorbian",
+    "id": "hsb",
+    "iso639_3": "hsb",
+    "durationHours": 2.71
+  },
+  {
+    "rank": 603,
+    "name": "Urdu",
+    "id": "ur",
+    "iso639_3": "urd",
+    "durationHours": 211.27
+  },
+  {
+    "rank": 604,
+    "name": "Ushojo",
+    "id": "ush",
+    "iso639_3": "ush",
+    "durationHours": 6.36
+  },
+  {
+    "rank": 605,
+    "name": "Uzbek",
+    "id": "uz",
+    "iso639_3": "uzb",
+    "durationHours": 115.28
+  },
+  {
+    "rank": 606,
+    "name": "Vai",
+    "id": "vai",
+    "iso639_3": "vai",
+    "durationHours": 8.76
+  },
+  {
+    "rank": 607,
+    "name": "Vietnamese",
+    "id": "vi",
+    "iso639_3": "vie",
+    "durationHours": 8481.98
+  },
+  {
+    "rank": 608,
+    "name": "Votic",
+    "id": "vot",
+    "iso639_3": "vot",
+    "durationHours": 0.1
+  },
+  {
+    "rank": 609,
+    "name": "Võro",
+    "id": "vro",
+    "iso639_3": "vro",
+    "durationHours": 15.66
+  },
+  {
+    "rank": 610,
+    "name": "Waci Gbe",
+    "id": "wci",
+    "iso639_3": "wci",
+    "durationHours": 8.02
+  },
+  {
+    "rank": 611,
+    "name": "Wadiyara Koli",
+    "id": "kxp",
+    "iso639_3": "kxp",
+    "durationHours": 20
+  },
+  {
+    "rank": 612,
+    "name": "Waja",
+    "id": "wja",
+    "iso639_3": "wja",
+    "durationHours": 10.22
+  },
+  {
+    "rank": 613,
+    "name": "Wakhi",
+    "id": "wbl",
+    "iso639_3": "wbl",
+    "durationHours": 11.67
+  },
+  {
+    "rank": 614,
+    "name": "Wanga",
+    "id": "lwg",
+    "iso639_3": "lwg",
+    "durationHours": 9.36
+  },
+  {
+    "rank": 615,
+    "name": "Wapan",
+    "id": "juk",
+    "iso639_3": "juk",
+    "durationHours": 10.22
+  },
+  {
+    "rank": 616,
+    "name": "Warji",
+    "id": "wji",
+    "iso639_3": "wji",
+    "durationHours": 11.39
+  },
+  {
+    "rank": 617,
+    "name": "Welsh",
+    "id": "cy",
+    "iso639_3": "cym",
+    "durationHours": 131.21
+  },
+  {
+    "rank": 618,
+    "name": "Wemale",
+    "id": "weo",
+    "iso639_3": "weo",
+    "durationHours": 9.09
+  },
+  {
+    "rank": 619,
+    "name": "Western Frisian",
+    "id": "fy",
+    "iso639_3": "fry",
+    "durationHours": 70.41
+  },
+  {
+    "rank": 620,
+    "name": "Western Highland Purepecha",
+    "id": "pua",
+    "iso639_3": "pua",
+    "durationHours": 10.17
+  },
+  {
+    "rank": 621,
+    "name": "Western Juxtlahuaca Mixtec",
+    "id": "jmx",
+    "iso639_3": "jmx",
+    "durationHours": 10.01
+  },
+  {
+    "rank": 622,
+    "name": "Western Maninkakan",
+    "id": "mlq",
+    "iso639_3": "mlq",
+    "durationHours": 9.83
+  },
+  {
+    "rank": 623,
+    "name": "Western Mari",
+    "id": "mrj",
+    "iso639_3": "mrj",
+    "durationHours": 32.26
+  },
+  {
+    "rank": 624,
+    "name": "Western Niger Fulfulde",
+    "id": "fuh",
+    "iso639_3": "fuh",
+    "durationHours": 9.69
+  },
+  {
+    "rank": 625,
+    "name": "Western Panjabi",
+    "id": "pnb",
+    "iso639_3": "pnb",
+    "durationHours": 10
+  },
+  {
+    "rank": 626,
+    "name": "Wolof",
+    "id": "wo",
+    "iso639_3": "wol",
+    "durationHours": 8.71
+  },
+  {
+    "rank": 627,
+    "name": "Wuzlam",
+    "id": "udl",
+    "iso639_3": "udl",
+    "durationHours": 9.23
+  },
+  {
+    "rank": 628,
+    "name": "Xanaguía Zapotec",
+    "id": "ztg",
+    "iso639_3": "ztg",
+    "durationHours": 9.86
+  },
+  {
+    "rank": 629,
+    "name": "Xhosa",
+    "id": "xh",
+    "iso639_3": "xho",
+    "durationHours": 13.35
+  },
+  {
+    "rank": 630,
+    "name": "Yace",
+    "id": "ekr",
+    "iso639_3": "ekr",
+    "durationHours": 10.76
+  },
+  {
+    "rank": 631,
+    "name": "Yakut",
+    "id": "sah",
+    "iso639_3": "sah",
+    "durationHours": 16.08
+  },
+  {
+    "rank": 632,
+    "name": "Yalahatan",
+    "id": "jal",
+    "iso639_3": "jal",
+    "durationHours": 11.18
+  },
+  {
+    "rank": 633,
+    "name": "Yanahuanca Pasco Quechua",
+    "id": "qur",
+    "iso639_3": "qur",
+    "durationHours": 9.95
+  },
+  {
+    "rank": 634,
+    "name": "Yangben",
+    "id": "yav",
+    "iso639_3": "yav",
+    "durationHours": 8.7
+  },
+  {
+    "rank": 635,
+    "name": "Yaqui",
+    "id": "yaq",
+    "iso639_3": "yaq",
+    "durationHours": 9.93
+  },
+  {
+    "rank": 636,
+    "name": "Yauyos Quechua",
+    "id": "qux",
+    "iso639_3": "qux",
+    "durationHours": 9.35
+  },
+  {
+    "rank": 637,
+    "name": "Yekhee",
+    "id": "ets",
+    "iso639_3": "ets",
+    "durationHours": 10.11
+  },
+  {
+    "rank": 638,
+    "name": "Yiddish",
+    "id": "yi",
+    "iso639_3": "yid",
+    "durationHours": 1.81
+  },
+  {
+    "rank": 639,
+    "name": "Yidgha",
+    "id": "ydg",
+    "iso639_3": "ydg",
+    "durationHours": 9.89
+  },
+  {
+    "rank": 640,
+    "name": "Yoruba",
+    "id": "yo",
+    "iso639_3": "yor",
+    "durationHours": 15.66
+  },
+  {
+    "rank": 641,
+    "name": "Yutanduchi Mixtec",
+    "id": "mab",
+    "iso639_3": "mab",
+    "durationHours": 9.26
+  },
+  {
+    "rank": 642,
+    "name": "Zacatlán-Ahuacatlán-Tepetzintla Nahuatl",
+    "id": "nhi",
+    "iso639_3": "nhi",
+    "durationHours": 0.05
+  },
+  {
+    "rank": 643,
+    "name": "Zarma",
+    "id": "dje",
+    "iso639_3": "dje",
+    "durationHours": 10.72
+  },
+  {
+    "rank": 644,
+    "name": "Zaza",
+    "id": "zza",
+    "iso639_3": "zza",
+    "durationHours": 1.52
+  },
+  {
+    "rank": 645,
+    "name": "Zulu",
+    "id": "zu",
+    "iso639_3": "zul",
+    "durationHours": 14.83
+  },
+  {
+    "rank": 646,
+    "name": "Ömie",
+    "id": "aom",
+    "iso639_3": "aom",
+    "durationHours": 8.19
+  }
+]
