@@ -3,7 +3,10 @@ import path from "node:path";
 
 import { env } from "./env";
 
-const STORAGE_ROOT = path.resolve(process.cwd(), env.AUDIO_STORAGE_DIR);
+const STORAGE_ROOT = path.resolve(
+  process.cwd(),
+  env.AUDIO_STORAGE_DIR || "./data/audio",
+);
 
 function resolveSafePath(relativeKey: string): string {
   const normalized = path.normalize(relativeKey).replace(/^(\.\.(\/|\\|$))+/, "");

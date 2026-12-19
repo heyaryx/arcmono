@@ -19,7 +19,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: SKIP_ENV_VALIDATION=1 npm run build
+      - run: npm run build
       - run: tar -czf arcmono-web-standalone.tar.gz .next public package.json package-lock.json scripts engine prisma next.config.ts
       - uses: actions/upload-artifact@v4
         with:
@@ -38,7 +38,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: SKIP_ENV_VALIDATION=1 npm run build
+      - run: npm run build
       - working-directory: desktop
         run: npm install
       - if: runner.os == 'macOS'
@@ -67,7 +67,6 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - uses: android-actions/setup-android@v3
       - working-directory: mobile
         run: |
           npm install

@@ -6,8 +6,9 @@ import { PrismaBetterSqlite3 } from "@prisma/adapter-better-sqlite3";
 import { env } from "./env";
 import { jsonStoreClient } from "./json-store";
 
-function resolveSqliteUrl(rawUrl: string): string {
-  const filePath = rawUrl.startsWith("file:") ? rawUrl.slice(5) : rawUrl;
+function resolveSqliteUrl(rawUrl: string | undefined): string {
+  const safeUrl = rawUrl || "file:./data/arcmono.db";
+  const filePath = safeUrl.startsWith("file:") ? safeUrl.slice(5) : safeUrl;
   const absolutePath = path.isAbsolute(filePath)
     ? filePath
     : path.resolve(process.cwd(), filePath);
