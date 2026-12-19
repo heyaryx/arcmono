@@ -35,10 +35,12 @@ npm start -- --tunnel
 
 ## Multi-Platform Builds (Release Assets)
 
-- **Desktop (macOS `.dmg` & Windows `.exe`):**
+- **Desktop (macOS `.dmg`/`.zip`, Windows `.exe`, Linux `.AppImage`/`.deb`/`.rpm`/`.tar.gz`):**
   ```bash
   cd desktop && npm install
-  npm run dist:mac   # or npm run dist:win
+  npm run dist:mac     # macOS
+  npm run dist:win     # Windows
+  npm run dist:linux   # Linux
   ```
 - **Android Companion (`.apk`):**
   ```bash

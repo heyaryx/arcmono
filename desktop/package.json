@@ -7,7 +7,8 @@
   "scripts": {
     "start": "electron .",
     "dist:mac": "electron-builder --mac dmg zip",
-    "dist:win": "electron-builder --win nsis portable"
+    "dist:win": "electron-builder --win nsis portable",
+    "dist:linux": "electron-builder --linux AppImage deb rpm tar.gz"
   },
   "devDependencies": {
     "electron": "^35.0.0",
@@ -25,6 +26,11 @@
     },
     "win": {
       "target": ["nsis", "portable"]
+    },
+    "linux": {
+      "category": "AudioVideo",
+      "maintainer": "Arcmono <opensource@arcmono.local>",
+      "target": ["AppImage", "deb", "rpm", "tar.gz"]
     },
     "files": ["main.js", "package.json"],
     "extraResources": [
