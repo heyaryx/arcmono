@@ -48,7 +48,12 @@ npm start -- --tunnel
   npx cap add android && npx cap sync android
   cd android && ./gradlew assembleDebug
   ```
-- **Automated GitHub Releases:** Tagging a release (`git tag v0.1.0 && git push --tags`) triggers [`.github/workflows/release.yml`](.github/workflows/release.yml) to build and attach Web, macOS `.dmg`, Windows `.exe`, and Android `.apk` assets.
+- **Docker (GitHub Packages / GHCR):**
+  ```bash
+  docker pull ghcr.io/heyaryx/arcmono:latest
+  docker run -p 3001:3001 -v $(pwd)/data:/app/data ghcr.io/heyaryx/arcmono:latest
+  ```
+- **Automated GitHub Releases & Packages:** Tagging a release (`git tag v0.1.1 && git push --tags`) triggers [`.github/workflows/release.yml`](.github/workflows/release.yml) to build and attach Web, macOS `.dmg`/`.zip`, Windows `.exe`, Linux `.AppImage`/`.deb`/`.rpm`/`.tar.gz`, and Android `.apk` assets — and publishes the Docker image to `ghcr.io/heyaryx/arcmono`.
 - **GitHub Pages:** Enable GitHub Pages from `/docs` on `main` to publish [`docs/index.html`](docs/index.html).
 
 ---

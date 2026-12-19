@@ -1,0 +1,17 @@
+.git
+.github
+node_modules
+.next
+data
+engine/.venv
+engine/__pycache__
+desktop
+mobile
+docs
+brag-output
+.agents
+.env
+.env.*
+!.env.example
+*.log
+*.tar.gz
